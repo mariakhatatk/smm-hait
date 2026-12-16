@@ -1,0 +1,7 @@
+reader,TaskType,TaskComplexity,KnowledgeType,ToolsUsed,all_three,KT_stated,KT_not_stated,sec_per_req
+I0 keyword (Eq. 27),0.958,0.691,0.641,0.809,0.434,1.0,0.321,
+I1 embedding,1.0,0.618,0.515,0.759,0.338,0.672,0.376,
+Gemma 4 E4B,0.992,0.608,0.625,0.718,0.394,0.939,0.347,0.19
+Gemma 4 12B,0.996,0.647,0.633,0.708,0.411,0.967,0.336,0.37
+Qwen3.6 27B,1.0,0.637,0.612,0.695,0.4,0.939,0.321,0.68
+oracle,1.0,1.0,1.0,1.0,1.0,1.0,1.0,

@@ -1,0 +1,630 @@
+{
+  "seed": 2026,
+  "params": {
+    "n_workers": 50,
+    "n_tasks": 2625,
+    "worker_levels": {
+      "Novice": 15,
+      "Intermediate": 20,
+      "Expert": 15
+    },
+    "experience_effect": {
+      "Novice": -0.55,
+      "Intermediate": 0.0,
+      "Expert": 0.55
+    },
+    "ability_sd": 0.25,
+    "complexity_effect": {
+      "Easy": 0.55,
+      "Medium": 0.0,
+      "Hard": -0.6
+    },
+    "practice_gain_max": {
+      "Novice": 0.6,
+      "Intermediate": 0.45,
+      "Expert": 0.12
+    },
+    "learning_rate_range": {
+      "Novice": [
+        0.05,
+        0.09
+      ],
+      "Intermediate": [
+        0.03,
+        0.06
+      ],
+      "Expert": [
+        0.01,
+        0.03
+      ]
+    },
+    "comm_effect": {
+      "Tacit": 0.22,
+      "Implicit": 0.13,
+      "Explicit": 0.04
+    },
+    "collab_effect": {
+      "Tacit": 0.22,
+      "Implicit": 0.13,
+      "Explicit": 0.04
+    },
+    "tacit_novice_penalty": -0.25,
+    "feedback_delay_effect": -0.1,
+    "stress_effect": -0.15,
+    "focus_effect": 0.25,
+    "skill_match_effect": 0.18,
+    "tool_fit_effect": 0.12,
+    "noise_sd": 0.45,
+    "accuracy_mean": 65.0,
+    "accuracy_scale": 13.0,
+    "base_completion_time": {
+      "Easy": 25.0,
+      "Medium": 38.0,
+      "Hard": 50.0
+    },
+    "physical_time_extra": 3.0,
+    "time_z_scale": 0.15,
+    "time_noise_sd": 0.15,
+    "qc_threshold": 72.0,
+    "qc_softness": 3.5,
+    "overtime_penalty": 1.0
+  },
+  "workers": [
+    {
+      "HumanID": "H001",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.20848074917956294,
+      "learn_k": 0.05840459372938945,
+      "comm_prop": 7.121749821405024,
+      "collab_prop": 6.0479939786563754,
+      "motivation_base": 6.753010528033209,
+      "stress_trait": -0.31140799789769824,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H002",
+      "ExperienceLevel": "Expert",
+      "ability": 0.21917954311717663,
+      "learn_k": 0.015231060926235999,
+      "comm_prop": 6.107844495278477,
+      "collab_prop": 5.563272888681999,
+      "motivation_base": 5.091601827028689,
+      "stress_trait": 0.8665902154951398,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H003",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.5458720356782079,
+      "learn_k": 0.04645449193873891,
+      "comm_prop": 6.363673523714071,
+      "collab_prop": 7.246743857463249,
+      "motivation_base": 9.465998946893835,
+      "stress_trait": 0.9710478721560792,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H004",
+      "ExperienceLevel": "Expert",
+      "ability": 0.2486214069550557,
+      "learn_k": 0.018325412859849323,
+      "comm_prop": 4.703413654131612,
+      "collab_prop": 5.01165581337982,
+      "motivation_base": 5.680523504871286,
+      "stress_trait": 0.1702979738946183,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H005",
+      "ExperienceLevel": "Novice",
+      "ability": -0.24635095840757204,
+      "learn_k": 0.05234940870062332,
+      "comm_prop": 4.833299130560207,
+      "collab_prop": 4.635206361271543,
+      "motivation_base": 4.425786717824009,
+      "stress_trait": -0.5477604449635882,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H006",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.06427691447159521,
+      "learn_k": 0.05875393202892101,
+      "comm_prop": 4.788025638113202,
+      "collab_prop": 5.1542476612201344,
+      "motivation_base": 4.0851404066174934,
+      "stress_trait": -0.41925353848780894,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H007",
+      "ExperienceLevel": "Expert",
+      "ability": 0.2799940963478448,
+      "learn_k": 0.015632269862011917,
+      "comm_prop": 4.800436370827855,
+      "collab_prop": 5.006828649428838,
+      "motivation_base": 5.282682496564556,
+      "stress_trait": 0.7721456390480697,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H008",
+      "ExperienceLevel": "Novice",
+      "ability": -0.1797697574985926,
+      "learn_k": 0.07405528485361604,
+      "comm_prop": 7.332909373926098,
+      "collab_prop": 6.296858724485573,
+      "motivation_base": 6.063072886130325,
+      "stress_trait": 0.2792994760742776,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H009",
+      "ExperienceLevel": "Novice",
+      "ability": -0.16601568311074455,
+      "learn_k": 0.07556105008891865,
+      "comm_prop": 4.019438185781364,
+      "collab_prop": 4.20188724299318,
+      "motivation_base": 6.745057619768045,
+      "stress_trait": 0.35281150881527884,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H010",
+      "ExperienceLevel": "Novice",
+      "ability": -0.32039081920494905,
+      "learn_k": 0.0553904580648452,
+      "comm_prop": 3.333695114471995,
+      "collab_prop": 5.176139883101824,
+      "motivation_base": 5.579407904485293,
+      "stress_trait": 0.15039032992978435,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H011",
+      "ExperienceLevel": "Novice",
+      "ability": -0.4893069536723557,
+      "learn_k": 0.07513391449452363,
+      "comm_prop": 4.243796540891587,
+      "collab_prop": 5.2009419322898305,
+      "motivation_base": 5.607614247527966,
+      "stress_trait": 0.837871851987746,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H012",
+      "ExperienceLevel": "Expert",
+      "ability": 0.1293134731733805,
+      "learn_k": 0.010654367563938307,
+      "comm_prop": 5.456305014924138,
+      "collab_prop": 6.024730066817439,
+      "motivation_base": 5.117850309115922,
+      "stress_trait": -1.3728294953021944,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H013",
+      "ExperienceLevel": "Novice",
+      "ability": -0.00679430184138394,
+      "learn_k": 0.06420244058354155,
+      "comm_prop": 4.765989813613505,
+      "collab_prop": 4.5302298217237675,
+      "motivation_base": 6.841277070320241,
+      "stress_trait": 0.5675205266451114,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H014",
+      "ExperienceLevel": "Expert",
+      "ability": -0.11459056964085226,
+      "learn_k": 0.021165947938970947,
+      "comm_prop": 6.842209791005174,
+      "collab_prop": 6.804037617912458,
+      "motivation_base": 6.792330024043639,
+      "stress_trait": 0.8342268852915566,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H015",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.07052006507113272,
+      "learn_k": 0.05152183515979181,
+      "comm_prop": 7.448275743484763,
+      "collab_prop": 5.6911626312829755,
+      "motivation_base": 4.788458580907459,
+      "stress_trait": 0.49110210365248014,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H016",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.5266459894604445,
+      "learn_k": 0.04059145301349421,
+      "comm_prop": 4.957162897366693,
+      "collab_prop": 6.033970325851158,
+      "motivation_base": 4.90928159379092,
+      "stress_trait": -1.4759849830297973,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H017",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.022730884820598415,
+      "learn_k": 0.05743368366308774,
+      "comm_prop": 3.7996689550717866,
+      "collab_prop": 4.024331095108202,
+      "motivation_base": 7.707896371776991,
+      "stress_trait": 0.9296025175639143,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H018",
+      "ExperienceLevel": "Novice",
+      "ability": 0.04785920823384835,
+      "learn_k": 0.06691784179086371,
+      "comm_prop": 5.464611208197852,
+      "collab_prop": 5.364016121240512,
+      "motivation_base": 5.884573538805614,
+      "stress_trait": -0.5113397106648779,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H019",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.11335474407575719,
+      "learn_k": 0.04095855170110382,
+      "comm_prop": 3.788222326456446,
+      "collab_prop": 4.711406277914698,
+      "motivation_base": 6.816866021560724,
+      "stress_trait": 0.37277541791276225,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H020",
+      "ExperienceLevel": "Expert",
+      "ability": -0.23549767223504733,
+      "learn_k": 0.016702700751721908,
+      "comm_prop": 6.62774926451389,
+      "collab_prop": 5.734896931489396,
+      "motivation_base": 6.867612425954033,
+      "stress_trait": 0.44587657486891136,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H021",
+      "ExperienceLevel": "Novice",
+      "ability": 0.08864842968670926,
+      "learn_k": 0.08245731490012934,
+      "comm_prop": 7.174418354781497,
+      "collab_prop": 6.18029917466399,
+      "motivation_base": 7.4328967096554575,
+      "stress_trait": -0.516562777608793,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H022",
+      "ExperienceLevel": "Expert",
+      "ability": -0.10668219673490509,
+      "learn_k": 0.02256616917348782,
+      "comm_prop": 7.210152375786569,
+      "collab_prop": 7.449014763230051,
+      "motivation_base": 7.250140482998067,
+      "stress_trait": 0.37962546955865345,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H023",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.18827214731028993,
+      "learn_k": 0.04385650791232703,
+      "comm_prop": 4.62698957141692,
+      "collab_prop": 5.338796425575906,
+      "motivation_base": 5.775451908226573,
+      "stress_trait": -2.2484483148785364,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H024",
+      "ExperienceLevel": "Novice",
+      "ability": -0.0923884027829723,
+      "learn_k": 0.07977767562375665,
+      "comm_prop": 5.637851733173365,
+      "collab_prop": 5.710248470277717,
+      "motivation_base": 6.2243513156471915,
+      "stress_trait": -0.8901545849733979,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H025",
+      "ExperienceLevel": "Expert",
+      "ability": 0.019014278191854212,
+      "learn_k": 0.014111453151933455,
+      "comm_prop": 5.944643232775145,
+      "collab_prop": 5.500940656524236,
+      "motivation_base": 6.18288921981155,
+      "stress_trait": 0.2468738504336033,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H026",
+      "ExperienceLevel": "Expert",
+      "ability": 0.03944271491466633,
+      "learn_k": 0.028382609819041477,
+      "comm_prop": 5.785515688333523,
+      "collab_prop": 6.117425994051823,
+      "motivation_base": 5.433842302901871,
+      "stress_trait": 0.4718377325522797,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H027",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.11877794498566137,
+      "learn_k": 0.0426297812203303,
+      "comm_prop": 5.626482407586007,
+      "collab_prop": 5.990596492211761,
+      "motivation_base": 4.817524693321472,
+      "stress_trait": 0.0372873782856382,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H028",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.1548219634415798,
+      "learn_k": 0.047084186909843076,
+      "comm_prop": 4.7065580150575705,
+      "collab_prop": 4.494433644994963,
+      "motivation_base": 4.308775751263235,
+      "stress_trait": -0.3699433136716064,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H029",
+      "ExperienceLevel": "Novice",
+      "ability": 0.09296075692437357,
+      "learn_k": 0.08107393151710346,
+      "comm_prop": 4.85045772238411,
+      "collab_prop": 4.760396519949181,
+      "motivation_base": 5.205928642689882,
+      "stress_trait": -0.6789061449035378,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H030",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.4057395319387941,
+      "learn_k": 0.03229064974455984,
+      "comm_prop": 5.243134386607345,
+      "collab_prop": 6.055273591310029,
+      "motivation_base": 8.287166641448472,
+      "stress_trait": -0.730240909274967,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H031",
+      "ExperienceLevel": "Novice",
+      "ability": 0.11905397815483268,
+      "learn_k": 0.07488278963811355,
+      "comm_prop": 6.413263684598222,
+      "collab_prop": 7.266138327333689,
+      "motivation_base": 7.077303290974186,
+      "stress_trait": 0.39188772018119933,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H032",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.17505576124311942,
+      "learn_k": 0.04517383058456271,
+      "comm_prop": 4.1555694846749685,
+      "collab_prop": 4.0546725657711455,
+      "motivation_base": 5.863573356217406,
+      "stress_trait": 0.216004688484678,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H033",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.06730430880334547,
+      "learn_k": 0.05626979554689536,
+      "comm_prop": 5.370784705088811,
+      "collab_prop": 5.505502853801703,
+      "motivation_base": 4.7205534582945425,
+      "stress_trait": 0.49998504776823194,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H034",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.20355009985943429,
+      "learn_k": 0.04774257846104401,
+      "comm_prop": 7.097138441329181,
+      "collab_prop": 6.503647152216347,
+      "motivation_base": 4.057809020165454,
+      "stress_trait": -1.0975271192021363,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H035",
+      "ExperienceLevel": "Novice",
+      "ability": -0.1717775480611951,
+      "learn_k": 0.05464418944383644,
+      "comm_prop": 5.593178900208379,
+      "collab_prop": 4.946819962990073,
+      "motivation_base": 6.178415705075239,
+      "stress_trait": 0.019136238580562254,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H036",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.08481413057425245,
+      "learn_k": 0.05323406318926438,
+      "comm_prop": 7.32807390344354,
+      "collab_prop": 6.5307010872952835,
+      "motivation_base": 5.453806401226526,
+      "stress_trait": -0.14687444741291955,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H037",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.28525955999655567,
+      "learn_k": 0.033366387722049536,
+      "comm_prop": 4.265897236096376,
+      "collab_prop": 4.776690120392383,
+      "motivation_base": 6.280410073512673,
+      "stress_trait": -0.8470795841903618,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H038",
+      "ExperienceLevel": "Novice",
+      "ability": 0.04306896584773082,
+      "learn_k": 0.07133425704884457,
+      "comm_prop": 6.6746628388834255,
+      "collab_prop": 5.621657419731148,
+      "motivation_base": 6.496069055413713,
+      "stress_trait": -0.39074156107908187,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H039",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.12432989819937044,
+      "learn_k": 0.035490462444962845,
+      "comm_prop": 4.391707678510903,
+      "collab_prop": 5.264873404891254,
+      "motivation_base": 5.867593932750313,
+      "stress_trait": 0.16124764871299896,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H040",
+      "ExperienceLevel": "Expert",
+      "ability": 0.06695010436800032,
+      "learn_k": 0.020515566001591393,
+      "comm_prop": 6.4650797646893015,
+      "collab_prop": 5.774124069550339,
+      "motivation_base": 4.856921670147829,
+      "stress_trait": 0.6505326831614909,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H041",
+      "ExperienceLevel": "Intermediate",
+      "ability": 0.4191878820013284,
+      "learn_k": 0.04553799329806996,
+      "comm_prop": 5.577226144992348,
+      "collab_prop": 4.695269599014409,
+      "motivation_base": 5.281437882208032,
+      "stress_trait": -0.6341953978473991,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H042",
+      "ExperienceLevel": "Expert",
+      "ability": -0.23224339289292248,
+      "learn_k": 0.02763542161696622,
+      "comm_prop": 6.252376973022147,
+      "collab_prop": 6.04711518910457,
+      "motivation_base": 5.193668933822498,
+      "stress_trait": -0.5455914565410138,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H043",
+      "ExperienceLevel": "Novice",
+      "ability": -0.15080701847288427,
+      "learn_k": 0.08842754808110952,
+      "comm_prop": 6.546843574737448,
+      "collab_prop": 6.060304541774851,
+      "motivation_base": 6.318943471700544,
+      "stress_trait": -0.32581011232503504,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H044",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.2714478985970977,
+      "learn_k": 0.04586277501737369,
+      "comm_prop": 5.222477740960703,
+      "collab_prop": 5.064663699213923,
+      "motivation_base": 7.741728079428336,
+      "stress_trait": -0.31039346109869315,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H045",
+      "ExperienceLevel": "Intermediate",
+      "ability": -0.279508030180153,
+      "learn_k": 0.032312054637462645,
+      "comm_prop": 5.955422609520131,
+      "collab_prop": 5.559420463206042,
+      "motivation_base": 6.72883152883453,
+      "stress_trait": -0.3439435872889699,
+      "skill": "Technical"
+    },
+    {
+      "HumanID": "H046",
+      "ExperienceLevel": "Expert",
+      "ability": -0.09920972305088084,
+      "learn_k": 0.020315488652852997,
+      "comm_prop": 2.0197351123089713,
+      "collab_prop": 3.6252909358538266,
+      "motivation_base": 6.472111489015352,
+      "stress_trait": -0.19670669024254187,
+      "skill": "None"
+    },
+    {
+      "HumanID": "H047",
+      "ExperienceLevel": "Expert",
+      "ability": -0.0339277211266632,
+      "learn_k": 0.027462625240831796,
+      "comm_prop": 6.498731504885293,
+      "collab_prop": 6.588843549773328,
+      "motivation_base": 4.814551492409002,
+      "stress_trait": 0.8251733258638191,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H048",
+      "ExperienceLevel": "Expert",
+      "ability": 0.22602892526372106,
+      "learn_k": 0.019718659568526763,
+      "comm_prop": 6.414927610429896,
+      "collab_prop": 5.519936899521146,
+      "motivation_base": 6.27923702171104,
+      "stress_trait": 0.1434396811795214,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H049",
+      "ExperienceLevel": "Novice",
+      "ability": -0.14517334601621218,
+      "learn_k": 0.05120753877037958,
+      "comm_prop": 7.914174949299907,
+      "collab_prop": 7.077007808927682,
+      "motivation_base": 7.1342293581526635,
+      "stress_trait": -0.3606279198273333,
+      "skill": "Problem-Solving"
+    },
+    {
+      "HumanID": "H050",
+      "ExperienceLevel": "Expert",
+      "ability": -0.3564036248764743,
+      "learn_k": 0.02860587497826156,
+      "comm_prop": 6.104930933532279,
+      "collab_prop": 5.460605696179822,
+      "motivation_base": 5.522232302481637,
+      "stress_trait": -0.08535983996447695,
+      "skill": "Problem-Solving"
+    }
+  ],
+  "variant": {
+    "novice_share": null,
+    "tacit_share": null,
+    "n_workers": 50,
+    "kt_probs": null
+  }
+}

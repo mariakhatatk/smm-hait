@@ -1,0 +1,1051 @@
+Task,request,register,dropped
+Task_1,"simple review CNC parameters, the usual way using the inspection software",shorthand,
+Task_2,retool the press quick,incomplete,knowledge
+Task_3,"normal quality inspection of the batch, as in the spec sheet on the MES terminal",shorthand,
+Task_4,Work order: mount the gearbox cover. Moderate task. As we normally do it. with hand tools,formal,
+Task_5,Work order: inspect the parts for defects. Difficult task. Documented procedure,formal,tools
+Task_6,"tricky check tolerances on the CNC parts, per the manual",shorthand,
+Task_7,"non-standard assembly job on line 2, from experience",shorthand,
+Task_8,Work order: check tolerances on the CNC parts. Moderate task. Per the manual. torque wrench needed,formal,
+Task_9,Work order: assemble the housing. Simple task. From experience,formal,tools
+Task_10,"quick assembly of the sub-module, like last time torque wrench needed",shorthand,
+Task_11,defect classification non-standard,incomplete,tools
+Task_12,quality inspection of the batch non-standard using the inspection software,incomplete,knowledge
+Task_13,"moderate assemble the housing, hard to explain, just know it",shorthand,
+Task_14,"moderate assembly of the sub-module, from experience",shorthand,
+Task_15,Work order: retool the press. Easy task,formal,knowledge
+Task_16,assembly of the sub-module non-standard,incomplete,knowledge;tools
+Task_17,"tricky assembly job on line 2, like last time",shorthand,
+Task_18,Work order: assemble the housing. Easy task. Needs a feel for it. with hand tools,formal,
+Task_19,assembly job on line 2 torque wrench needed,incomplete,complexity
+Task_20,Work order: fit and mount the bracket. Standard task. torque wrench needed,formal,knowledge
+Task_21,"tricky fit and mount the bracket, hard to explain, just know it with hand tools",shorthand,
+Task_22,Work order: check tolerances on the CNC parts. Quick task,formal,knowledge;tools
+Task_23,review CNC parameters normal,incomplete,tools
+Task_24,Work order: retool the press. task. Per the manual. using the inspection software,formal,complexity
+Task_25,Work order: inspect the parts for defects. Routine task. As we normally do it. using the inspection software,formal,
+Task_26,"standard line changeover, follow the SOP",shorthand,
+Task_27,tricky defect classification,shorthand,knowledge
+Task_28,Work order: defect classification. task. Like last time,formal,complexity;tools
+Task_29,setup and inspection of fixtures,incomplete,complexity;tools
+Task_30,Work order: mount the gearbox cover. Tricky task. with hand tools,formal,knowledge
+Task_31,"not too complex mount the gearbox cover, documented procedure with hand tools",shorthand,
+Task_32,"machine setup, expert judgement needed torque wrench needed",shorthand,complexity
+Task_33,"simple machine setup, by touch",shorthand,tools
+Task_34,Work order: line changeover. Easy task. Per the manual,formal,
+Task_35,assembly of the sub-module quick,incomplete,knowledge
+Task_36,Work order: retool the press. Tricky task. Expert judgement needed,formal,tools
+Task_37,assembly job on line 2 quick with hand tools,incomplete,
+Task_38,check tolerances on the CNC parts,incomplete,complexity
+Task_39,inspect the parts for defects complex,incomplete,tools
+Task_40,Work order: retool the press. Simple task. As in the spec sheet. using the inspection software,formal,
+Task_41,Work order: review CNC parameters. Normal task. Per the manual. using the inspection software,formal,
+Task_42,Work order: fit and mount the bracket. Tricky task. Like last time. with hand tools,formal,
+Task_43,"non-standard retool the press, as we normally do it",shorthand,
+Task_44,"Work order: assemble the housing. Moderate task. Hard to explain, just know it. torque wrench needed",formal,
+Task_45,"routine defect classification, from experience on the MES terminal",shorthand,
+Task_46,Work order: inspect the parts for defects. Quick task. Like last time,formal,tools
+Task_47,"assembly job on line 2, with hand tools",shorthand,complexity;knowledge
+Task_48,Work order: check tolerances on the CNC parts. Easy task. Follow the sop. on the MES terminal,formal,
+Task_49,quality inspection of the batch complex on the MES terminal,incomplete,
+Task_50,"tricky assembly job on line 2, the usual way",shorthand,
+Task_51,Work order: mount the gearbox cover. Quick task. Needs a feel for it,formal,tools
+Task_52,machine setup non-standard,incomplete,tools
+Task_53,Work order: defect classification. Quick task. Follow the sop,formal,tools
+Task_54,Work order: fit and mount the bracket. Standard task. From experience. torque wrench needed,formal,
+Task_55,assembly job on line 2 moderate torque wrench needed,incomplete,knowledge
+Task_56,changeover to the new variant using the inspection software,incomplete,complexity;knowledge
+Task_57,check tolerances on the CNC parts using the inspection software,incomplete,complexity;knowledge
+Task_58,Work order: check tolerances on the CNC parts. Simple task. By touch,formal,
+Task_59,quality inspection of the batch simple on the MES terminal,incomplete,
+Task_60,complex line changeover,shorthand,knowledge;tools
+Task_61,Work order: assemble the housing. Easy task. From experience. torque wrench needed,formal,
+Task_62,assemble the housing moderate,incomplete,tools
+Task_63,"not too complex fit and mount the bracket, like last time with hand tools",shorthand,
+Task_64,assembly job on line 2 not too complex with hand tools,incomplete,
+Task_65,"easy review CNC parameters, follow the SOP on the MES terminal",shorthand,
+Task_66,"retool the press, documented procedure",shorthand,complexity;tools
+Task_67,Work order: defect classification. Normal task. Per the manual. on the MES terminal,formal,
+Task_68,routine inspect the parts for defects,shorthand,knowledge
+Task_69,"easy review CNC parameters, using the inspection software",shorthand,knowledge
+Task_70,assemble the housing,incomplete,complexity
+Task_71,Work order: assemble the housing. Moderate task. As in the spec sheet. torque wrench needed,formal,
+Task_72,Work order: assembly job on line 2. Normal task. on the MES terminal,formal,knowledge
+Task_73,"routine fit and mount the bracket, as we normally do it",shorthand,tools
+Task_74,"normal changeover to the new variant, like last time on the MES terminal",shorthand,
+Task_75,"tricky assemble the housing, the usual way with hand tools",shorthand,
+Task_76,"line changeover, torque wrench needed",shorthand,complexity;knowledge
+Task_77,"routine assemble the housing, from experience torque wrench needed",shorthand,
+Task_78,standard assembly of the sub-module,shorthand,knowledge
+Task_79,Work order: setup and inspection of fixtures. Not too complex task. using the inspection software,formal,knowledge
+Task_80,assembly job on line 2,incomplete,complexity;knowledge;tools
+Task_81,Work order: assemble the housing. Complex task,formal,knowledge;tools
+Task_82,"review CNC parameters, like last time",shorthand,complexity
+Task_83,"normal machine setup, per the manual with hand tools",shorthand,
+Task_84,quality inspection of the batch difficult on the MES terminal,incomplete,knowledge
+Task_85,"quality inspection of the batch, from experience",shorthand,complexity
+Task_86,Work order: assembly job on line 2. Routine task. As we normally do it. with hand tools,formal,
+Task_87,"standard review CNC parameters, from experience using the inspection software",shorthand,
+Task_88,"easy check tolerances on the CNC parts, on the MES terminal",shorthand,knowledge
+Task_89,line changeover routine torque wrench needed,incomplete,knowledge
+Task_90,machine setup,incomplete,complexity;tools
+Task_91,Work order: inspect the parts for defects. Difficult task,formal,knowledge
+Task_92,"review CNC parameters, follow the SOP on the MES terminal",shorthand,complexity
+Task_93,line changeover standard,incomplete,
+Task_94,"setup and inspection of fixtures, per the manual",shorthand,complexity
+Task_95,machine setup,incomplete,complexity;knowledge;tools
+Task_96,"simple inspect the parts for defects, follow the SOP using the inspection software",shorthand,
+Task_97,assembly of the sub-module non-standard with hand tools,incomplete,
+Task_98,Work order: retool the press. Easy task. From experience. torque wrench needed,formal,
+Task_99,quality inspection of the batch quick,incomplete,tools
+Task_100,setup and inspection of fixtures quick with hand tools,incomplete,knowledge
+Task_101,Work order: quality inspection of the batch. Not too complex task,formal,knowledge
+Task_102,Work order: assemble the housing. Normal task. using the inspection software,formal,knowledge
+Task_103,Work order: line changeover. Standard task. Documented procedure. with hand tools,formal,
+Task_104,Work order: assembly of the sub-module. Easy task. Follow the sop,formal,
+Task_105,"non-standard line changeover, per the manual using the inspection software",shorthand,
+Task_106,"normal changeover to the new variant, per the manual",shorthand,
+Task_107,inspect the parts for defects complex using the inspection software,incomplete,
+Task_108,"not too complex changeover to the new variant, as in the spec sheet",shorthand,
+Task_109,inspect the parts for defects tricky,incomplete,tools
+Task_110,Work order: machine setup. Not too complex task. The usual way,formal,tools
+Task_111,Work order: defect classification. Quick task. Like last time. on the MES terminal,formal,
+Task_112,Work order: changeover to the new variant. task,formal,complexity;knowledge
+Task_113,setup and inspection of fixtures,incomplete,complexity
+Task_114,Work order: fit and mount the bracket. Quick task. Like last time. with hand tools,formal,
+Task_115,Work order: review CNC parameters. Difficult task,formal,knowledge
+Task_116,defect classification moderate torque wrench needed,incomplete,
+Task_117,Work order: inspect the parts for defects. Routine task. From experience. on the MES terminal,formal,
+Task_118,mount the gearbox cover with hand tools,incomplete,complexity
+Task_119,Work order: setup and inspection of fixtures. Routine task. From experience. with hand tools,formal,
+Task_120,retool the press routine,incomplete,knowledge;tools
+Task_121,Work order: machine setup. task. Expert judgement needed. on the MES terminal,formal,complexity
+Task_122,inspect the parts for defects routine,incomplete,knowledge
+Task_123,"moderate inspect the parts for defects, as in the spec sheet on the MES terminal",shorthand,
+Task_124,assembly job on line 2 non-standard,incomplete,
+Task_125,Work order: retool the press. Quick task. torque wrench needed,formal,knowledge
+Task_126,assemble the housing torque wrench needed,incomplete,complexity
+Task_127,easy check tolerances on the CNC parts,shorthand,knowledge
+Task_128,mount the gearbox cover with hand tools,incomplete,complexity
+Task_129,"quick assembly of the sub-module, expert judgement needed",shorthand,
+Task_130,check tolerances on the CNC parts on the MES terminal,incomplete,complexity
+Task_131,"routine mount the gearbox cover, per the manual using the inspection software",shorthand,
+Task_132,Work order: review CNC parameters. task. Documented procedure,formal,complexity
+Task_133,Work order: changeover to the new variant. Normal task. As we normally do it. on the MES terminal,formal,
+Task_134,fit and mount the bracket,incomplete,complexity;tools
+Task_135,review CNC parameters complex,incomplete,tools
+Task_136,Work order: defect classification. Not too complex task. Documented procedure. using the inspection software,formal,
+Task_137,"routine review CNC parameters, as in the spec sheet",shorthand,
+Task_138,"defect classification, on the MES terminal",shorthand,complexity;knowledge
+Task_139,"difficult assembly of the sub-module, hard to explain, just know it using the inspection software",shorthand,
+Task_140,Work order: assembly job on line 2. Difficult task. Expert judgement needed,formal,
+Task_141,"easy assembly of the sub-module, follow the SOP",shorthand,tools
+Task_142,Work order: defect classification. task,formal,complexity;knowledge
+Task_143,"easy fit and mount the bracket, the usual way torque wrench needed",shorthand,
+Task_144,"quick setup and inspection of fixtures, documented procedure",shorthand,
+Task_145,Work order: review CNC parameters. Tricky task. The usual way,formal,
+Task_146,Work order: retool the press. Normal task. Per the manual,formal,
+Task_147,changeover to the new variant moderate on the MES terminal,incomplete,
+Task_148,Work order: assembly job on line 2. Tricky task. Like last time,formal,
+Task_149,"standard quality inspection of the batch, as we normally do it using the inspection software",shorthand,
+Task_150,"not too complex quality inspection of the batch, like last time",shorthand,
+Task_151,defect classification easy,incomplete,tools
+Task_152,inspect the parts for defects complex on the MES terminal,incomplete,
+Task_153,setup and inspection of fixtures moderate,incomplete,knowledge;tools
+Task_154,"simple assemble the housing, as in the spec sheet torque wrench needed",shorthand,
+Task_155,Work order: assembly job on line 2. Simple task. torque wrench needed,formal,knowledge
+Task_156,retool the press using the inspection software,incomplete,complexity
+Task_157,Work order: review CNC parameters. task. using the inspection software,formal,complexity;knowledge
+Task_158,"simple assembly of the sub-module, like last time",shorthand,tools
+Task_159,Work order: mount the gearbox cover. Easy task. The usual way,formal,
+Task_160,"Work order: defect classification. Tricky task. Hard to explain, just know it. on the MES terminal",formal,
+Task_161,assembly job on line 2 moderate,incomplete,tools
+Task_162,"not too complex fit and mount the bracket, on the MES terminal",shorthand,knowledge
+Task_163,"changeover to the new variant, on the MES terminal",shorthand,complexity;knowledge
+Task_164,setup and inspection of fixtures simple,incomplete,knowledge
+Task_165,Work order: defect classification. Easy task. From experience. with hand tools,formal,
+Task_166,quality inspection of the batch difficult,incomplete,tools
+Task_167,review CNC parameters complex on the MES terminal,incomplete,
+Task_168,"difficult inspect the parts for defects, documented procedure on the MES terminal",shorthand,
+Task_169,defect classification easy,incomplete,
+Task_170,"check tolerances on the CNC parts, like last time",shorthand,complexity;tools
+Task_171,"difficult inspect the parts for defects, using the inspection software",shorthand,knowledge
+Task_172,"easy mount the gearbox cover, with hand tools",shorthand,knowledge
+Task_173,fit and mount the bracket torque wrench needed,incomplete,complexity
+Task_174,non-standard review CNC parameters,shorthand,knowledge
+Task_175,"tricky line changeover, follow the SOP",shorthand,
+Task_176,Work order: mount the gearbox cover. Non-standard task. As we normally do it,formal,
+Task_177,"moderate check tolerances on the CNC parts, from experience",shorthand,
+Task_178,Work order: machine setup. Standard task. on the MES terminal,formal,knowledge
+Task_179,"assemble the housing, as we normally do it with hand tools",shorthand,complexity
+Task_180,"Work order: mount the gearbox cover. Routine task. Hard to explain, just know it",formal,
+Task_181,changeover to the new variant using the inspection software,incomplete,complexity;knowledge
+Task_182,"fit and mount the bracket, from experience using the inspection software",shorthand,complexity
+Task_183,quality inspection of the batch,incomplete,complexity;tools
+Task_184,Work order: assembly job on line 2. Tricky task. As in the spec sheet. torque wrench needed,formal,
+Task_185,"assembly of the sub-module, like last time",shorthand,complexity
+Task_186,defect classification simple,incomplete,tools
+Task_187,"assemble the housing, like last time torque wrench needed",shorthand,complexity
+Task_188,Work order: mount the gearbox cover. Tricky task. Follow the sop,formal,tools
+Task_189,"setup and inspection of fixtures, follow the SOP",shorthand,complexity;tools
+Task_190,"Work order: mount the gearbox cover. Complex task. Hard to explain, just know it. with hand tools",formal,
+Task_191,"not too complex mount the gearbox cover, with hand tools",shorthand,knowledge
+Task_192,"not too complex check tolerances on the CNC parts, like last time torque wrench needed",shorthand,
+Task_193,Work order: fit and mount the bracket. task. Follow the sop. with hand tools,formal,complexity
+Task_194,"defect classification, per the manual using the inspection software",shorthand,complexity
+Task_195,setup and inspection of fixtures not too complex with hand tools,incomplete,knowledge
+Task_196,"simple machine setup, from experience with hand tools",shorthand,
+Task_197,Work order: review CNC parameters. Quick task. Like last time,formal,tools
+Task_198,Work order: mount the gearbox cover. Routine task. The usual way. torque wrench needed,formal,
+Task_199,check tolerances on the CNC parts quick,incomplete,
+Task_200,quality inspection of the batch complex,incomplete,tools
+Task_201,"check tolerances on the CNC parts, follow the SOP",shorthand,complexity;tools
+Task_202,"fit and mount the bracket, like last time",shorthand,complexity;tools
+Task_203,"standard setup and inspection of fixtures, follow the SOP",shorthand,tools
+Task_204,line changeover,incomplete,complexity;knowledge;tools
+Task_205,defect classification,incomplete,complexity;knowledge;tools
+Task_206,"mount the gearbox cover, as we normally do it",shorthand,complexity;tools
+Task_207,Work order: assembly job on line 2. Tricky task. From experience,formal,
+Task_208,"setup and inspection of fixtures, from experience",shorthand,complexity
+Task_209,changeover to the new variant quick using the inspection software,incomplete,
+Task_210,Work order: review CNC parameters. Difficult task. Follow the sop,formal,
+Task_211,Work order: review CNC parameters. Quick task. Follow the sop,formal,
+Task_212,"standard setup and inspection of fixtures, per the manual on the MES terminal",shorthand,
+Task_213,"complex review CNC parameters, like last time",shorthand,tools
+Task_214,inspect the parts for defects quick,incomplete,knowledge;tools
+Task_215,check tolerances on the CNC parts not too complex using the inspection software,incomplete,
+Task_216,Work order: assembly of the sub-module. Difficult task. Per the manual. torque wrench needed,formal,
+Task_217,assembly of the sub-module torque wrench needed,incomplete,complexity;knowledge
+Task_218,non-standard defect classification,shorthand,knowledge;tools
+Task_219,"standard check tolerances on the CNC parts, follow the SOP",shorthand,
+Task_220,Work order: quality inspection of the batch. Tricky task. The usual way,formal,
+Task_221,setup and inspection of fixtures,incomplete,complexity
+Task_222,Work order: setup and inspection of fixtures. task. The usual way. torque wrench needed,formal,complexity
+Task_223,Work order: machine setup. Quick task. Follow the sop. using the inspection software,formal,
+Task_224,assemble the housing,incomplete,complexity;tools
+Task_225,assemble the housing,incomplete,complexity;knowledge;tools
+Task_226,Work order: assembly job on line 2. Complex task. As in the spec sheet. with hand tools,formal,
+Task_227,fit and mount the bracket simple,incomplete,knowledge
+Task_228,machine setup easy,incomplete,knowledge;tools
+Task_229,setup and inspection of fixtures difficult,incomplete,knowledge;tools
+Task_230,inspect the parts for defects,incomplete,complexity
+Task_231,Work order: setup and inspection of fixtures. Routine task. on the MES terminal,formal,knowledge
+Task_232,Work order: defect classification. Easy task. Per the manual. with hand tools,formal,
+Task_233,defect classification complex,incomplete,
+Task_234,"easy check tolerances on the CNC parts, as in the spec sheet on the MES terminal",shorthand,
+Task_235,"standard assembly of the sub-module, with hand tools",shorthand,knowledge
+Task_236,"moderate setup and inspection of fixtures, documented procedure",shorthand,
+Task_237,"non-standard machine setup, expert judgement needed torque wrench needed",shorthand,
+Task_238,Work order: quality inspection of the batch. Routine task. Documented procedure,formal,
+Task_239,Work order: assembly of the sub-module. Easy task,formal,knowledge;tools
+Task_240,check tolerances on the CNC parts routine,incomplete,knowledge;tools
+Task_241,Work order: defect classification. Complex task. Follow the sop. using the inspection software,formal,
+Task_242,"tricky line changeover, hard to explain, just know it with hand tools",shorthand,
+Task_243,"standard assemble the housing, the usual way on the MES terminal",shorthand,
+Task_244,Work order: changeover to the new variant. Normal task. From experience. on the MES terminal,formal,
+Task_245,inspect the parts for defects easy,incomplete,
+Task_246,Work order: assembly job on line 2. Easy task. Documented procedure. with hand tools,formal,
+Task_247,"simple machine setup, like last time on the MES terminal",shorthand,
+Task_248,"simple fit and mount the bracket, the usual way using the inspection software",shorthand,
+Task_249,defect classification easy,incomplete,tools
+Task_250,"easy assemble the housing, from experience",shorthand,
+Task_251,assembly of the sub-module non-standard torque wrench needed,incomplete,
+Task_252,Work order: inspect the parts for defects. Difficult task. using the inspection software,formal,knowledge
+Task_253,defect classification routine,incomplete,tools
+Task_254,Work order: check tolerances on the CNC parts. Standard task. Like last time. on the MES terminal,formal,
+Task_255,quality inspection of the batch using the inspection software,incomplete,complexity;knowledge
+Task_256,Work order: changeover to the new variant. task. From experience. using the inspection software,formal,complexity
+Task_257,Work order: retool the press. task. Like last time,formal,complexity
+Task_258,Work order: assembly of the sub-module. Easy task. As in the spec sheet,formal,
+Task_259,Work order: mount the gearbox cover. Moderate task. Like last time,formal,tools
+Task_260,defect classification routine using the inspection software,incomplete,knowledge
+Task_261,"non-standard line changeover, the usual way",shorthand,tools
+Task_262,Work order: defect classification. Tricky task. Documented procedure,formal,
+Task_263,quality inspection of the batch difficult using the inspection software,incomplete,
+Task_264,inspect the parts for defects,incomplete,complexity;tools
+Task_265,Work order: assembly job on line 2. Routine task. Follow the sop. with hand tools,formal,
+Task_266,tricky check tolerances on the CNC parts,shorthand,knowledge
+Task_267,check tolerances on the CNC parts using the inspection software,incomplete,complexity;knowledge
+Task_268,Work order: assemble the housing. Tricky task. Follow the sop. using the inspection software,formal,
+Task_269,fit and mount the bracket with hand tools,incomplete,complexity
+Task_270,Work order: fit and mount the bracket. Complex task. with hand tools,formal,knowledge
+Task_271,machine setup,shorthand,complexity;knowledge
+Task_272,"standard assembly of the sub-module, from experience torque wrench needed",shorthand,
+Task_273,"quick inspect the parts for defects, follow the SOP",shorthand,tools
+Task_274,"complex assembly of the sub-module, follow the SOP",shorthand,tools
+Task_275,assemble the housing quick,incomplete,knowledge
+Task_276,Work order: assembly of the sub-module. task. Follow the sop. with hand tools,formal,complexity
+Task_277,setup and inspection of fixtures on the MES terminal,incomplete,complexity
+Task_278,changeover to the new variant complex using the inspection software,incomplete,knowledge
+Task_279,"simple fit and mount the bracket, as in the spec sheet",shorthand,tools
+Task_280,changeover to the new variant normal,incomplete,
+Task_281,fit and mount the bracket,incomplete,complexity;tools
+Task_282,Work order: setup and inspection of fixtures. Routine task. From experience. on the MES terminal,formal,
+Task_283,defect classification,incomplete,complexity;tools
+Task_284,"tricky mount the gearbox cover, the usual way with hand tools",shorthand,
+Task_285,quality inspection of the batch,incomplete,complexity;knowledge;tools
+Task_286,"assemble the housing, as we normally do it",shorthand,complexity
+Task_287,Work order: assembly of the sub-module. Non-standard task. Like last time,formal,
+Task_288,"complex mount the gearbox cover, like last time",shorthand,
+Task_289,Work order: check tolerances on the CNC parts. Complex task. Documented procedure. using the inspection software,formal,
+Task_290,assembly of the sub-module,incomplete,complexity;tools
+Task_291,inspect the parts for defects quick,incomplete,knowledge;tools
+Task_292,"routine fit and mount the bracket, like last time",shorthand,tools
+Task_293,Work order: assemble the housing. Simple task,formal,knowledge;tools
+Task_294,Work order: quality inspection of the batch. task. As in the spec sheet. on the MES terminal,formal,complexity
+Task_295,defect classification on the MES terminal,incomplete,complexity
+Task_296,"standard assembly job on line 2, as we normally do it",shorthand,
+Task_297,Work order: changeover to the new variant. Complex task. Per the manual,formal,
+Task_298,line changeover normal,incomplete,knowledge
+Task_299,machine setup routine,incomplete,tools
+Task_300,Work order: assembly job on line 2. Difficult task. From experience,formal,tools
+Task_301,Work order: line changeover. Moderate task,formal,knowledge
+Task_302,Work order: check tolerances on the CNC parts. Easy task. As in the spec sheet. using the inspection software,formal,
+Task_303,machine setup complex,incomplete,tools
+Task_304,"not too complex mount the gearbox cover, as in the spec sheet torque wrench needed",shorthand,
+Task_305,Work order: setup and inspection of fixtures. Normal task,formal,knowledge
+Task_306,"changeover to the new variant, hard to explain, just know it on the MES terminal",shorthand,complexity
+Task_307,"not too complex machine setup, the usual way",shorthand,tools
+Task_308,assemble the housing moderate,incomplete,knowledge
+Task_309,Work order: setup and inspection of fixtures. Quick task,formal,knowledge;tools
+Task_310,"non-standard retool the press, from experience",shorthand,tools
+Task_311,mount the gearbox cover not too complex,incomplete,knowledge;tools
+Task_312,machine setup using the inspection software,incomplete,complexity
+Task_313,Work order: changeover to the new variant. Non-standard task. Expert judgement needed,formal,
+Task_314,Work order: quality inspection of the batch. Normal task,formal,knowledge
+Task_315,Work order: inspect the parts for defects. Complex task. Like last time. on the MES terminal,formal,
+Task_316,"quick assembly of the sub-module, as we normally do it with hand tools",shorthand,
+Task_317,Work order: changeover to the new variant. Routine task. Per the manual,formal,
+Task_318,"moderate inspect the parts for defects, follow the SOP",shorthand,tools
+Task_319,assembly of the sub-module,incomplete,complexity
+Task_320,setup and inspection of fixtures using the inspection software,incomplete,complexity
+Task_321,assemble the housing,incomplete,complexity;tools
+Task_322,fit and mount the bracket,incomplete,complexity
+Task_323,"simple fit and mount the bracket, as we normally do it",shorthand,
+Task_324,Work order: assemble the housing. Simple task. Per the manual,formal,
+Task_325,"moderate fit and mount the bracket, with hand tools",shorthand,knowledge
+Task_326,Work order: fit and mount the bracket. Difficult task. From experience. torque wrench needed,formal,
+Task_327,Work order: inspect the parts for defects. Routine task. using the inspection software,formal,knowledge
+Task_328,assemble the housing standard,incomplete,tools
+Task_329,assembly job on line 2 not too complex,incomplete,tools
+Task_330,Work order: review CNC parameters. Standard task. As in the spec sheet. using the inspection software,formal,
+Task_331,"retool the press, as in the spec sheet with hand tools",shorthand,complexity
+Task_332,retool the press,incomplete,complexity;knowledge
+Task_333,"complex fit and mount the bracket, needs a feel for it",shorthand,tools
+Task_334,Work order: machine setup. Non-standard task. Follow the sop. using the inspection software,formal,
+Task_335,non-standard mount the gearbox cover,shorthand,knowledge
+Task_336,Work order: machine setup. Moderate task. The usual way. on the MES terminal,formal,
+Task_337,Work order: assembly of the sub-module. Easy task. As we normally do it. torque wrench needed,formal,
+Task_338,"not too complex mount the gearbox cover, from experience torque wrench needed",shorthand,
+Task_339,"mount the gearbox cover, like last time",shorthand,complexity
+Task_340,"standard setup and inspection of fixtures, as we normally do it torque wrench needed",shorthand,
+Task_341,Work order: mount the gearbox cover. Standard task. Per the manual. torque wrench needed,formal,
+Task_342,Work order: setup and inspection of fixtures. Quick task. As in the spec sheet. using the inspection software,formal,
+Task_343,"quick assembly of the sub-module, with hand tools",shorthand,knowledge
+Task_344,retool the press,incomplete,complexity;knowledge;tools
+Task_345,Work order: changeover to the new variant. task,formal,complexity;knowledge
+Task_346,"difficult retool the press, per the manual torque wrench needed",shorthand,
+Task_347,Work order: setup and inspection of fixtures. Difficult task. Documented procedure. torque wrench needed,formal,
+Task_348,machine setup simple,incomplete,tools
+Task_349,"fit and mount the bracket, expert judgement needed",shorthand,complexity
+Task_350,Work order: line changeover. Easy task. Expert judgement needed. on the MES terminal,formal,
+Task_351,"complex fit and mount the bracket, follow the SOP",shorthand,
+Task_352,assembly job on line 2 complex,incomplete,tools
+Task_353,"non-standard mount the gearbox cover, as in the spec sheet on the MES terminal",shorthand,
+Task_354,"machine setup, from experience",shorthand,complexity
+Task_355,fit and mount the bracket easy,incomplete,knowledge;tools
+Task_356,assemble the housing easy using the inspection software,incomplete,knowledge
+Task_357,Work order: machine setup. Not too complex task. Like last time. on the MES terminal,formal,
+Task_358,Work order: assembly job on line 2. task. Like last time. torque wrench needed,formal,complexity
+Task_359,non-standard line changeover,shorthand,knowledge
+Task_360,fit and mount the bracket moderate torque wrench needed,incomplete,knowledge
+Task_361,retool the press standard on the MES terminal,incomplete,
+Task_362,inspect the parts for defects moderate,incomplete,
+Task_363,"not too complex inspect the parts for defects, on the MES terminal",shorthand,knowledge
+Task_364,"tricky line changeover, like last time",shorthand,
+Task_365,"routine changeover to the new variant, torque wrench needed",shorthand,knowledge
+Task_366,Work order: mount the gearbox cover. Difficult task,formal,knowledge;tools
+Task_367,"easy inspect the parts for defects, per the manual using the inspection software",shorthand,
+Task_368,Work order: machine setup. Complex task. Per the manual. using the inspection software,formal,
+Task_369,"assembly of the sub-module, needs a feel for it",shorthand,complexity;tools
+Task_370,non-standard mount the gearbox cover,shorthand,knowledge
+Task_371,"assemble the housing, expert judgement needed torque wrench needed",shorthand,complexity
+Task_372,"non-standard line changeover, torque wrench needed",shorthand,knowledge
+Task_373,Work order: review CNC parameters. Complex task. Follow the sop,formal,
+Task_374,Work order: assemble the housing. Non-standard task. with hand tools,formal,knowledge
+Task_375,"complex assembly job on line 2, follow the SOP",shorthand,
+Task_376,"tricky line changeover, like last time with hand tools",shorthand,
+Task_377,assemble the housing normal with hand tools,incomplete,
+Task_378,Work order: check tolerances on the CNC parts. Not too complex task. Documented procedure,formal,tools
+Task_379,"line changeover, as we normally do it torque wrench needed",shorthand,complexity
+Task_380,Work order: check tolerances on the CNC parts. Normal task. Per the manual,formal,tools
+Task_381,Work order: line changeover. task. Documented procedure. torque wrench needed,formal,complexity
+Task_382,machine setup difficult,incomplete,tools
+Task_383,"moderate changeover to the new variant, as we normally do it torque wrench needed",shorthand,
+Task_384,"assembly job on line 2, per the manual with hand tools",shorthand,complexity
+Task_385,inspect the parts for defects difficult,incomplete,tools
+Task_386,retool the press complex,incomplete,knowledge;tools
+Task_387,Work order: setup and inspection of fixtures. Non-standard task. As in the spec sheet,formal,
+Task_388,setup and inspection of fixtures standard,incomplete,tools
+Task_389,not too complex assembly of the sub-module,shorthand,knowledge;tools
+Task_390,Work order: changeover to the new variant. Simple task. Follow the sop. torque wrench needed,formal,
+Task_391,Work order: retool the press. Normal task,formal,knowledge;tools
+Task_392,"not too complex inspect the parts for defects, follow the SOP using the inspection software",shorthand,
+Task_393,"standard defect classification, documented procedure",shorthand,
+Task_394,Work order: defect classification. Tricky task. As we normally do it,formal,tools
+Task_395,retool the press tricky on the MES terminal,incomplete,knowledge
+Task_396,"easy assemble the housing, the usual way torque wrench needed",shorthand,
+Task_397,"non-standard quality inspection of the batch, using the inspection software",shorthand,knowledge
+Task_398,Work order: retool the press. Non-standard task. As we normally do it. using the inspection software,formal,
+Task_399,"difficult machine setup, the usual way",shorthand,
+Task_400,setup and inspection of fixtures with hand tools,incomplete,complexity;knowledge
+Task_401,defect classification easy,incomplete,
+Task_402,Work order: defect classification. Complex task. using the inspection software,formal,knowledge
+Task_403,Work order: check tolerances on the CNC parts. Complex task. Documented procedure,formal,tools
+Task_404,setup and inspection of fixtures,incomplete,complexity;tools
+Task_405,Work order: assemble the housing. task. The usual way. with hand tools,formal,complexity
+Task_406,retool the press not too complex on the MES terminal,incomplete,knowledge
+Task_407,assembly of the sub-module,incomplete,complexity;knowledge;tools
+Task_408,Work order: line changeover. Complex task. Follow the sop. torque wrench needed,formal,
+Task_409,assembly job on line 2 routine,incomplete,tools
+Task_410,Work order: setup and inspection of fixtures. Difficult task. torque wrench needed,formal,knowledge
+Task_411,"tricky mount the gearbox cover, follow the SOP using the inspection software",shorthand,
+Task_412,assembly job on line 2 moderate with hand tools,incomplete,
+Task_413,line changeover simple torque wrench needed,incomplete,knowledge
+Task_414,Work order: review CNC parameters. Easy task. As we normally do it. on the MES terminal,formal,
+Task_415,changeover to the new variant moderate with hand tools,incomplete,knowledge
+Task_416,Work order: line changeover. task. The usual way. torque wrench needed,formal,complexity
+Task_417,quality inspection of the batch,incomplete,complexity;tools
+Task_418,quality inspection of the batch quick,incomplete,tools
+Task_419,"complex quality inspection of the batch, the usual way",shorthand,
+Task_420,Work order: line changeover. task. on the MES terminal,formal,complexity;knowledge
+Task_421,machine setup on the MES terminal,incomplete,complexity
+Task_422,Work order: retool the press. task. Like last time. using the inspection software,formal,complexity
+Task_423,defect classification standard using the inspection software,incomplete,knowledge
+Task_424,simple review CNC parameters,shorthand,knowledge;tools
+Task_425,mount the gearbox cover standard,incomplete,knowledge
+Task_426,line changeover not too complex on the MES terminal,incomplete,
+Task_427,Work order: defect classification. Normal task. The usual way. on the MES terminal,formal,
+Task_428,"fit and mount the bracket, follow the SOP using the inspection software",shorthand,complexity
+Task_429,review CNC parameters simple,incomplete,tools
+Task_430,assembly of the sub-module quick,incomplete,knowledge
+Task_431,fit and mount the bracket complex with hand tools,incomplete,
+Task_432,"routine assemble the housing, needs a feel for it",shorthand,
+Task_433,Work order: quality inspection of the batch. Difficult task. Per the manual. on the MES terminal,formal,
+Task_434,retool the press routine,incomplete,
+Task_435,assemble the housing not too complex torque wrench needed,incomplete,knowledge
+Task_436,fit and mount the bracket,incomplete,complexity;knowledge
+Task_437,Work order: assembly of the sub-module. Routine task,formal,knowledge;tools
+Task_438,changeover to the new variant easy using the inspection software,incomplete,
+Task_439,Work order: line changeover. Difficult task. From experience,formal,tools
+Task_440,"quick assembly job on line 2, expert judgement needed with hand tools",shorthand,
+Task_441,"mount the gearbox cover, needs a feel for it",shorthand,complexity;tools
+Task_442,check tolerances on the CNC parts routine,incomplete,
+Task_443,"fit and mount the bracket, like last time torque wrench needed",shorthand,complexity
+Task_444,Work order: fit and mount the bracket. Tricky task,formal,knowledge;tools
+Task_445,Work order: mount the gearbox cover. Normal task. As we normally do it,formal,tools
+Task_446,inspect the parts for defects using the inspection software,incomplete,complexity
+Task_447,assemble the housing moderate torque wrench needed,incomplete,
+Task_448,defect classification complex,incomplete,tools
+Task_449,Work order: assemble the housing. Non-standard task. Like last time,formal,
+Task_450,Work order: check tolerances on the CNC parts. Not too complex task. The usual way. on the MES terminal,formal,
+Task_451,fit and mount the bracket normal torque wrench needed,incomplete,
+Task_452,changeover to the new variant tricky on the MES terminal,incomplete,knowledge
+Task_453,check tolerances on the CNC parts quick using the inspection software,incomplete,
+Task_454,"normal inspect the parts for defects, as we normally do it",shorthand,tools
+Task_455,fit and mount the bracket,incomplete,complexity
+Task_456,quick mount the gearbox cover,shorthand,knowledge;tools
+Task_457,Work order: assembly job on line 2. Not too complex task. From experience,formal,
+Task_458,Work order: defect classification. task. Follow the sop. using the inspection software,formal,complexity
+Task_459,Work order: defect classification. Difficult task. Like last time,formal,tools
+Task_460,"normal assembly job on line 2, documented procedure with hand tools",shorthand,
+Task_461,mount the gearbox cover,incomplete,complexity;knowledge;tools
+Task_462,changeover to the new variant simple,incomplete,tools
+Task_463,Work order: machine setup. Simple task. As we normally do it,formal,
+Task_464,check tolerances on the CNC parts,incomplete,complexity
+Task_465,"easy setup and inspection of fixtures, documented procedure with hand tools",shorthand,
+Task_466,"tricky line changeover, the usual way with hand tools",shorthand,
+Task_467,Work order: retool the press. task. torque wrench needed,formal,complexity;knowledge
+Task_468,"complex retool the press, follow the SOP",shorthand,
+Task_469,assembly of the sub-module moderate,incomplete,tools
+Task_470,quality inspection of the batch standard on the MES terminal,incomplete,
+Task_471,inspect the parts for defects non-standard,incomplete,knowledge
+Task_472,"machine setup, as in the spec sheet",shorthand,complexity;tools
+Task_473,assemble the housing,incomplete,complexity;tools
+Task_474,defect classification complex,incomplete,tools
+Task_475,Work order: inspect the parts for defects. task. Like last time. on the MES terminal,formal,complexity
+Task_476,"normal assembly of the sub-module, documented procedure torque wrench needed",shorthand,
+Task_477,Work order: mount the gearbox cover. Easy task. From experience. torque wrench needed,formal,
+Task_478,Work order: mount the gearbox cover. Moderate task. From experience,formal,tools
+Task_479,"normal machine setup, by touch",shorthand,tools
+Task_480,"non-standard assemble the housing, the usual way",shorthand,
+Task_481,line changeover routine,incomplete,knowledge;tools
+Task_482,Work order: mount the gearbox cover. Difficult task. As we normally do it. with hand tools,formal,
+Task_483,Work order: defect classification. Easy task. The usual way. on the MES terminal,formal,
+Task_484,Work order: machine setup. Tricky task. on the MES terminal,formal,knowledge
+Task_485,Work order: mount the gearbox cover. Complex task,formal,knowledge
+Task_486,Work order: retool the press. task. Per the manual. using the inspection software,formal,complexity
+Task_487,fit and mount the bracket,incomplete,complexity;tools
+Task_488,"difficult line changeover, follow the SOP",shorthand,
+Task_489,"normal assemble the housing, expert judgement needed torque wrench needed",shorthand,
+Task_490,Work order: setup and inspection of fixtures. Difficult task,formal,knowledge;tools
+Task_491,"simple quality inspection of the batch, needs a feel for it using the inspection software",shorthand,
+Task_492,Work order: machine setup. Moderate task. Expert judgement needed. on the MES terminal,formal,
+Task_493,"fit and mount the bracket, as we normally do it with hand tools",shorthand,complexity
+Task_494,"not too complex check tolerances on the CNC parts, hard to explain, just know it",shorthand,
+Task_495,Work order: setup and inspection of fixtures. Not too complex task. Per the manual. with hand tools,formal,
+Task_496,Work order: check tolerances on the CNC parts. Non-standard task. Documented procedure,formal,tools
+Task_497,inspect the parts for defects routine on the MES terminal,incomplete,knowledge
+Task_498,Work order: mount the gearbox cover. Moderate task. As we normally do it,formal,
+Task_499,"routine check tolerances on the CNC parts, hard to explain, just know it using the inspection software",shorthand,
+Task_500,inspect the parts for defects,incomplete,complexity;tools
+Task_501,Work order: changeover to the new variant. Non-standard task. Per the manual. torque wrench needed,formal,
+Task_502,assemble the housing torque wrench needed,incomplete,complexity
+Task_503,Work order: changeover to the new variant. task. The usual way. torque wrench needed,formal,complexity
+Task_504,changeover to the new variant not too complex,incomplete,knowledge;tools
+Task_505,mount the gearbox cover tricky,incomplete,
+Task_506,"not too complex machine setup, with hand tools",shorthand,knowledge
+Task_507,assembly job on line 2 on the MES terminal,incomplete,complexity;knowledge
+Task_508,Work order: fit and mount the bracket. Moderate task. torque wrench needed,formal,knowledge
+Task_509,Work order: retool the press. Not too complex task. The usual way,formal,
+Task_510,"standard machine setup, expert judgement needed with hand tools",shorthand,
+Task_511,machine setup non-standard,incomplete,tools
+Task_512,"check tolerances on the CNC parts, using the inspection software",shorthand,complexity;knowledge
+Task_513,inspect the parts for defects,incomplete,complexity;knowledge;tools
+Task_514,Work order: machine setup. Moderate task. The usual way. using the inspection software,formal,
+Task_515,Work order: check tolerances on the CNC parts. Quick task. By touch,formal,
+Task_516,changeover to the new variant routine,incomplete,tools
+Task_517,Work order: fit and mount the bracket. task. Per the manual. on the MES terminal,formal,complexity
+Task_518,standard retool the press,shorthand,knowledge
+Task_519,Work order: review CNC parameters. task. As in the spec sheet,formal,complexity
+Task_520,assemble the housing,incomplete,complexity;tools
+Task_521,Work order: assemble the housing. Quick task. torque wrench needed,formal,knowledge
+Task_522,"normal setup and inspection of fixtures, as in the spec sheet with hand tools",shorthand,
+Task_523,Work order: retool the press. Non-standard task. Documented procedure. on the MES terminal,formal,
+Task_524,"fit and mount the bracket, hard to explain, just know it",shorthand,complexity
+Task_525,Work order: mount the gearbox cover. Moderate task. Like last time. with hand tools,formal,
+Task_526,"quick machine setup, as we normally do it on the MES terminal",shorthand,
+Task_527,quality inspection of the batch,incomplete,complexity;tools
+Task_528,Work order: setup and inspection of fixtures. Standard task. From experience,formal,
+Task_529,"routine machine setup, from experience",shorthand,
+Task_530,"normal fit and mount the bracket, as in the spec sheet",shorthand,
+Task_531,"moderate fit and mount the bracket, needs a feel for it on the MES terminal",shorthand,
+Task_532,Work order: inspect the parts for defects. Standard task. From experience. on the MES terminal,formal,
+Task_533,line changeover non-standard using the inspection software,incomplete,knowledge
+Task_534,Work order: fit and mount the bracket. Complex task. Per the manual,formal,
+Task_535,Work order: review CNC parameters. Non-standard task. on the MES terminal,formal,knowledge
+Task_536,Work order: assembly job on line 2. task. Needs a feel for it,formal,complexity;tools
+Task_537,"complex assembly job on line 2, by touch with hand tools",shorthand,
+Task_538,Work order: assembly of the sub-module. task. The usual way,formal,complexity
+Task_539,Work order: machine setup. Difficult task. As in the spec sheet. on the MES terminal,formal,
+Task_540,mount the gearbox cover,incomplete,complexity;knowledge
+Task_541,"not too complex quality inspection of the batch, follow the SOP torque wrench needed",shorthand,
+Task_542,Work order: assemble the housing. Non-standard task. Like last time,formal,
+Task_543,assembly of the sub-module non-standard torque wrench needed,incomplete,knowledge
+Task_544,fit and mount the bracket easy,incomplete,knowledge
+Task_545,check tolerances on the CNC parts,incomplete,complexity;knowledge;tools
+Task_546,"assembly job on line 2, from experience torque wrench needed",shorthand,complexity
+Task_547,"standard review CNC parameters, as in the spec sheet",shorthand,
+Task_548,review CNC parameters using the inspection software,incomplete,complexity
+Task_549,fit and mount the bracket standard,incomplete,tools
+Task_550,"standard changeover to the new variant, hard to explain, just know it",shorthand,tools
+Task_551,machine setup with hand tools,incomplete,complexity;knowledge
+Task_552,retool the press quick,incomplete,tools
+Task_553,"quick setup and inspection of fixtures, follow the SOP torque wrench needed",shorthand,
+Task_554,changeover to the new variant,incomplete,complexity;tools
+Task_555,"difficult machine setup, as we normally do it with hand tools",shorthand,
+Task_556,fit and mount the bracket difficult,incomplete,
+Task_557,setup and inspection of fixtures,incomplete,complexity;tools
+Task_558,assembly job on line 2 routine,incomplete,tools
+Task_559,mount the gearbox cover,incomplete,complexity;tools
+Task_560,assembly of the sub-module quick on the MES terminal,incomplete,knowledge
+Task_561,machine setup,incomplete,complexity
+Task_562,assemble the housing normal torque wrench needed,incomplete,
+Task_563,Work order: mount the gearbox cover. Not too complex task. As we normally do it,formal,
+Task_564,mount the gearbox cover,incomplete,complexity;knowledge;tools
+Task_565,"line changeover, using the inspection software",shorthand,complexity;knowledge
+Task_566,"difficult line changeover, expert judgement needed on the MES terminal",shorthand,
+Task_567,easy setup and inspection of fixtures,shorthand,knowledge
+Task_568,assemble the housing complex with hand tools,incomplete,
+Task_569,"easy quality inspection of the batch, like last time on the MES terminal",shorthand,
+Task_570,machine setup difficult,incomplete,
+Task_571,setup and inspection of fixtures torque wrench needed,incomplete,complexity;knowledge
+Task_572,standard defect classification,shorthand,knowledge
+Task_573,"difficult machine setup, as in the spec sheet torque wrench needed",shorthand,
+Task_574,Work order: check tolerances on the CNC parts. Simple task. The usual way,formal,
+Task_575,"not too complex review CNC parameters, follow the SOP on the MES terminal",shorthand,
+Task_576,"Work order: setup and inspection of fixtures. Easy task. Hard to explain, just know it",formal,tools
+Task_577,"non-standard assembly of the sub-module, with hand tools",shorthand,knowledge
+Task_578,Work order: quality inspection of the batch. Standard task. Like last time. on the MES terminal,formal,
+Task_579,standard fit and mount the bracket,shorthand,knowledge
+Task_580,"easy mount the gearbox cover, torque wrench needed",shorthand,knowledge
+Task_581,"changeover to the new variant, from experience on the MES terminal",shorthand,complexity
+Task_582,changeover to the new variant with hand tools,incomplete,complexity
+Task_583,"difficult check tolerances on the CNC parts, from experience on the MES terminal",shorthand,
+Task_584,"tricky assemble the housing, hard to explain, just know it on the MES terminal",shorthand,
+Task_585,Work order: assembly job on line 2. Easy task. The usual way. torque wrench needed,formal,
+Task_586,inspect the parts for defects tricky on the MES terminal,incomplete,knowledge
+Task_587,Work order: quality inspection of the batch. Non-standard task. Documented procedure. on the MES terminal,formal,
+Task_588,mount the gearbox cover,incomplete,complexity;knowledge;tools
+Task_589,assembly of the sub-module torque wrench needed,incomplete,complexity
+Task_590,"not too complex assemble the housing, by touch torque wrench needed",shorthand,
+Task_591,Work order: fit and mount the bracket. Not too complex task,formal,knowledge
+Task_592,inspect the parts for defects tricky on the MES terminal,incomplete,knowledge
+Task_593,"routine setup and inspection of fixtures, as in the spec sheet",shorthand,tools
+Task_594,Work order: review CNC parameters. Difficult task. Documented procedure. using the inspection software,formal,
+Task_595,"easy quality inspection of the batch, as we normally do it using the inspection software",shorthand,
+Task_596,"quick setup and inspection of fixtures, like last time",shorthand,tools
+Task_597,Work order: assemble the housing. Non-standard task. Follow the sop. torque wrench needed,formal,
+Task_598,"tricky assemble the housing, as we normally do it",shorthand,tools
+Task_599,assembly job on line 2,incomplete,complexity;tools
+Task_600,Work order: mount the gearbox cover. task. As in the spec sheet,formal,complexity
+Task_601,Work order: assembly job on line 2. Quick task,formal,knowledge;tools
+Task_602,line changeover complex,incomplete,tools
+Task_603,line changeover simple torque wrench needed,incomplete,knowledge
+Task_604,"routine machine setup, from experience using the inspection software",shorthand,
+Task_605,Work order: quality inspection of the batch. Standard task. From experience,formal,
+Task_606,Work order: quality inspection of the batch. task. Like last time. using the inspection software,formal,complexity
+Task_607,Work order: review CNC parameters. Normal task. Documented procedure. using the inspection software,formal,
+Task_608,Work order: machine setup. Complex task. on the MES terminal,formal,knowledge
+Task_609,Work order: quality inspection of the batch. Not too complex task,formal,knowledge;tools
+Task_610,Work order: assembly job on line 2. Routine task. As in the spec sheet. with hand tools,formal,
+Task_611,retool the press,incomplete,complexity;tools
+Task_612,defect classification tricky on the MES terminal,incomplete,knowledge
+Task_613,not too complex assembly of the sub-module,shorthand,knowledge;tools
+Task_614,simple fit and mount the bracket,shorthand,knowledge;tools
+Task_615,line changeover,incomplete,complexity
+Task_616,"not too complex retool the press, needs a feel for it",shorthand,
+Task_617,assembly of the sub-module complex with hand tools,incomplete,
+Task_618,check tolerances on the CNC parts non-standard,incomplete,tools
+Task_619,inspect the parts for defects on the MES terminal,incomplete,complexity
+Task_620,"difficult assembly of the sub-module, as we normally do it",shorthand,tools
+Task_621,assembly job on line 2 torque wrench needed,incomplete,complexity
+Task_622,check tolerances on the CNC parts on the MES terminal,incomplete,complexity
+Task_623,"Work order: retool the press. Difficult task. Hard to explain, just know it. with hand tools",formal,
+Task_624,Work order: inspect the parts for defects. Quick task. Follow the sop,formal,
+Task_625,"moderate assembly of the sub-module, follow the SOP torque wrench needed",shorthand,
+Task_626,"check tolerances on the CNC parts, follow the SOP",shorthand,complexity
+Task_627,Work order: check tolerances on the CNC parts. Routine task. From experience. using the inspection software,formal,
+Task_628,defect classification difficult on the MES terminal,incomplete,knowledge
+Task_629,"easy review CNC parameters, using the inspection software",shorthand,knowledge
+Task_630,line changeover non-standard,incomplete,
+Task_631,Work order: quality inspection of the batch. Simple task. As we normally do it. using the inspection software,formal,
+Task_632,Work order: machine setup. Moderate task,formal,knowledge
+Task_633,assemble the housing standard,incomplete,tools
+Task_634,Work order: machine setup. Not too complex task. using the inspection software,formal,knowledge
+Task_635,Work order: inspect the parts for defects. Easy task,formal,knowledge;tools
+Task_636,Work order: defect classification. Normal task. From experience. on the MES terminal,formal,
+Task_637,"not too complex defect classification, from experience",shorthand,
+Task_638,Work order: assembly of the sub-module. task. From experience,formal,complexity
+Task_639,check tolerances on the CNC parts routine,incomplete,knowledge;tools
+Task_640,changeover to the new variant,incomplete,complexity;knowledge;tools
+Task_641,assembly job on line 2 torque wrench needed,incomplete,complexity
+Task_642,fit and mount the bracket,incomplete,complexity;tools
+Task_643,defect classification,incomplete,complexity;knowledge;tools
+Task_644,Work order: changeover to the new variant. task. Like last time. on the MES terminal,formal,complexity
+Task_645,Work order: assembly of the sub-module. task. As we normally do it,formal,complexity;tools
+Task_646,assemble the housing normal,incomplete,knowledge
+Task_647,machine setup,incomplete,complexity
+Task_648,Work order: defect classification. task. Like last time. on the MES terminal,formal,complexity
+Task_649,"standard assembly of the sub-module, with hand tools",shorthand,knowledge
+Task_650,changeover to the new variant on the MES terminal,incomplete,complexity;knowledge
+Task_651,Work order: line changeover. Quick task. From experience. with hand tools,formal,
+Task_652,inspect the parts for defects,incomplete,complexity;knowledge;tools
+Task_653,mount the gearbox cover torque wrench needed,incomplete,complexity;knowledge
+Task_654,changeover to the new variant quick torque wrench needed,incomplete,
+Task_655,"non-standard machine setup, needs a feel for it torque wrench needed",shorthand,
+Task_656,fit and mount the bracket routine with hand tools,incomplete,
+Task_657,"difficult assemble the housing, from experience",shorthand,tools
+Task_658,"quick assembly of the sub-module, as we normally do it torque wrench needed",shorthand,
+Task_659,"quick assembly of the sub-module, expert judgement needed with hand tools",shorthand,
+Task_660,"normal mount the gearbox cover, per the manual with hand tools",shorthand,
+Task_661,line changeover normal with hand tools,incomplete,
+Task_662,"simple setup and inspection of fixtures, follow the SOP",shorthand,tools
+Task_663,Work order: changeover to the new variant. Simple task. Per the manual. torque wrench needed,formal,
+Task_664,"normal assembly of the sub-module, as in the spec sheet with hand tools",shorthand,
+Task_665,mount the gearbox cover,incomplete,complexity;knowledge
+Task_666,assembly job on line 2 quick with hand tools,incomplete,knowledge
+Task_667,normal line changeover,shorthand,knowledge
+Task_668,"quick defect classification, documented procedure",shorthand,
+Task_669,fit and mount the bracket standard,incomplete,tools
+Task_670,assembly of the sub-module easy with hand tools,incomplete,knowledge
+Task_671,"standard assembly of the sub-module, per the manual",shorthand,
+Task_672,"simple assembly job on line 2, needs a feel for it with hand tools",shorthand,
+Task_673,inspect the parts for defects routine,incomplete,knowledge;tools
+Task_674,defect classification routine,incomplete,tools
+Task_675,Work order: retool the press. Moderate task. From experience,formal,
+Task_676,"changeover to the new variant, per the manual using the inspection software",shorthand,complexity
+Task_677,Work order: review CNC parameters. Quick task. using the inspection software,formal,knowledge
+Task_678,quality inspection of the batch on the MES terminal,incomplete,complexity;knowledge
+Task_679,check tolerances on the CNC parts not too complex,incomplete,tools
+Task_680,Work order: line changeover. Difficult task. As we normally do it. torque wrench needed,formal,
+Task_681,Work order: assembly of the sub-module. task. torque wrench needed,formal,complexity;knowledge
+Task_682,check tolerances on the CNC parts using the inspection software,incomplete,complexity;knowledge
+Task_683,"simple assembly job on line 2, torque wrench needed",shorthand,knowledge
+Task_684,"standard assembly job on line 2, with hand tools",shorthand,knowledge
+Task_685,assemble the housing,incomplete,complexity
+Task_686,easy fit and mount the bracket,shorthand,knowledge
+Task_687,mount the gearbox cover routine with hand tools,incomplete,knowledge
+Task_688,"easy check tolerances on the CNC parts, follow the SOP",shorthand,
+Task_689,machine setup,incomplete,complexity;tools
+Task_690,"standard defect classification, as in the spec sheet on the MES terminal",shorthand,
+Task_691,"tricky defect classification, using the inspection software",shorthand,knowledge
+Task_692,Work order: inspect the parts for defects. Quick task. Follow the sop. using the inspection software,formal,
+Task_693,"quick assembly of the sub-module, hard to explain, just know it",shorthand,
+Task_694,Work order: inspect the parts for defects. Routine task. Follow the sop. on the MES terminal,formal,
+Task_695,Work order: assembly job on line 2. Simple task. From experience,formal,tools
+Task_696,check tolerances on the CNC parts normal,incomplete,tools
+Task_697,line changeover not too complex with hand tools,incomplete,
+Task_698,Work order: mount the gearbox cover. Non-standard task. Like last time. with hand tools,formal,
+Task_699,Work order: fit and mount the bracket. Routine task. Per the manual. torque wrench needed,formal,
+Task_700,Work order: quality inspection of the batch. task. Like last time. on the MES terminal,formal,complexity
+Task_701,"routine assemble the housing, like last time",shorthand,
+Task_702,Work order: changeover to the new variant. Normal task. From experience,formal,
+Task_703,"moderate inspect the parts for defects, per the manual on the MES terminal",shorthand,
+Task_704,assemble the housing,incomplete,complexity;knowledge;tools
+Task_705,fit and mount the bracket quick,incomplete,knowledge;tools
+Task_706,assembly of the sub-module routine with hand tools,incomplete,
+Task_707,review CNC parameters tricky torque wrench needed,incomplete,
+Task_708,Work order: assembly job on line 2. task. The usual way. with hand tools,formal,complexity
+Task_709,Work order: changeover to the new variant. Complex task. As we normally do it. using the inspection software,formal,
+Task_710,"routine assemble the housing, like last time",shorthand,
+Task_711,Work order: machine setup. Complex task. Like last time,formal,tools
+Task_712,Work order: assembly job on line 2. Tricky task. From experience. torque wrench needed,formal,
+Task_713,"machine setup, expert judgement needed using the inspection software",shorthand,complexity
+Task_714,assembly job on line 2 difficult torque wrench needed,incomplete,knowledge
+Task_715,assemble the housing torque wrench needed,incomplete,complexity
+Task_716,Work order: fit and mount the bracket. Moderate task. The usual way,formal,tools
+Task_717,"simple setup and inspection of fixtures, from experience",shorthand,
+Task_718,Work order: setup and inspection of fixtures. Tricky task. torque wrench needed,formal,knowledge
+Task_719,normal mount the gearbox cover,shorthand,knowledge;tools
+Task_720,retool the press with hand tools,incomplete,complexity
+Task_721,normal mount the gearbox cover,shorthand,knowledge
+Task_722,inspect the parts for defects tricky on the MES terminal,incomplete,knowledge
+Task_723,review CNC parameters quick using the inspection software,incomplete,
+Task_724,review CNC parameters tricky,incomplete,
+Task_725,Work order: machine setup. Quick task. As we normally do it,formal,
+Task_726,"complex review CNC parameters, follow the SOP",shorthand,
+Task_727,Work order: setup and inspection of fixtures. Quick task. By touch. torque wrench needed,formal,
+Task_728,defect classification tricky,incomplete,
+Task_729,"non-standard retool the press, using the inspection software",shorthand,knowledge
+Task_730,check tolerances on the CNC parts difficult,incomplete,tools
+Task_731,Work order: check tolerances on the CNC parts. Quick task. Per the manual. using the inspection software,formal,
+Task_732,assembly of the sub-module difficult,incomplete,knowledge;tools
+Task_733,Work order: line changeover. Simple task. with hand tools,formal,knowledge
+Task_734,Work order: check tolerances on the CNC parts. Tricky task. As we normally do it. using the inspection software,formal,
+Task_735,"assemble the housing, from experience",shorthand,complexity;tools
+Task_736,Work order: setup and inspection of fixtures. task. Follow the sop. using the inspection software,formal,complexity
+Task_737,quality inspection of the batch complex,incomplete,knowledge;tools
+Task_738,Work order: line changeover. Standard task. Documented procedure,formal,tools
+Task_739,Work order: check tolerances on the CNC parts. Routine task. Per the manual. using the inspection software,formal,
+Task_740,Work order: assemble the housing. Routine task. By touch,formal,tools
+Task_741,changeover to the new variant tricky,incomplete,
+Task_742,not too complex assembly of the sub-module,shorthand,knowledge
+Task_743,quality inspection of the batch simple,incomplete,tools
+Task_744,"difficult defect classification, from experience on the MES terminal",shorthand,
+Task_745,"easy check tolerances on the CNC parts, hard to explain, just know it",shorthand,tools
+Task_746,"non-standard fit and mount the bracket, per the manual with hand tools",shorthand,
+Task_747,Work order: fit and mount the bracket. Quick task. By touch. torque wrench needed,formal,
+Task_748,Work order: fit and mount the bracket. Difficult task. Needs a feel for it,formal,tools
+Task_749,Work order: quality inspection of the batch. Non-standard task. From experience,formal,tools
+Task_750,inspect the parts for defects on the MES terminal,incomplete,complexity
+Task_751,"normal review CNC parameters, per the manual on the MES terminal",shorthand,
+Task_752,fit and mount the bracket easy,incomplete,knowledge;tools
+Task_753,fit and mount the bracket difficult using the inspection software,incomplete,
+Task_754,changeover to the new variant routine on the MES terminal,incomplete,knowledge
+Task_755,Work order: setup and inspection of fixtures. task. The usual way,formal,complexity
+Task_756,"machine setup, torque wrench needed",shorthand,complexity;knowledge
+Task_757,complex assemble the housing,shorthand,knowledge
+Task_758,"simple assemble the housing, as we normally do it with hand tools",shorthand,
+Task_759,Work order: setup and inspection of fixtures. Routine task. torque wrench needed,formal,knowledge
+Task_760,Work order: assemble the housing. Quick task. Like last time. with hand tools,formal,
+Task_761,"easy check tolerances on the CNC parts, like last time",shorthand,
+Task_762,defect classification normal,incomplete,
+Task_763,Work order: changeover to the new variant. Routine task. Expert judgement needed,formal,tools
+Task_764,changeover to the new variant complex,incomplete,knowledge
+Task_765,fit and mount the bracket moderate with hand tools,incomplete,
+Task_766,assembly of the sub-module tricky,incomplete,tools
+Task_767,"complex assemble the housing, torque wrench needed",shorthand,knowledge
+Task_768,changeover to the new variant quick,incomplete,tools
+Task_769,Work order: check tolerances on the CNC parts. Tricky task. The usual way. using the inspection software,formal,
+Task_770,Work order: line changeover. Quick task. Documented procedure. using the inspection software,formal,
+Task_771,"moderate quality inspection of the batch, follow the SOP",shorthand,tools
+Task_772,Work order: defect classification. Moderate task. As in the spec sheet. on the MES terminal,formal,
+Task_773,Work order: machine setup. Routine task,formal,knowledge;tools
+Task_774,defect classification using the inspection software,incomplete,complexity
+Task_775,changeover to the new variant complex on the MES terminal,incomplete,
+Task_776,Work order: mount the gearbox cover. Easy task. Per the manual,formal,tools
+Task_777,"difficult fit and mount the bracket, expert judgement needed using the inspection software",shorthand,
+Task_778,Work order: quality inspection of the batch. Normal task. As we normally do it. torque wrench needed,formal,
+Task_779,mount the gearbox cover normal torque wrench needed,incomplete,
+Task_780,Work order: retool the press. Standard task. From experience,formal,
+Task_781,"non-standard retool the press, from experience",shorthand,
+Task_782,review CNC parameters,incomplete,complexity;knowledge;tools
+Task_783,Work order: quality inspection of the batch. Simple task. By touch,formal,tools
+Task_784,machine setup using the inspection software,incomplete,complexity;knowledge
+Task_785,defect classification using the inspection software,incomplete,complexity
+Task_786,Work order: setup and inspection of fixtures. task. From experience,formal,complexity
+Task_787,assembly job on line 2 complex on the MES terminal,incomplete,knowledge
+Task_788,assembly of the sub-module tricky with hand tools,incomplete,
+Task_789,Work order: mount the gearbox cover. Standard task. Like last time. with hand tools,formal,
+Task_790,Work order: changeover to the new variant. Standard task. on the MES terminal,formal,knowledge
+Task_791,line changeover,incomplete,complexity;knowledge;tools
+Task_792,Work order: inspect the parts for defects. Simple task. Follow the sop,formal,tools
+Task_793,"non-standard retool the press, expert judgement needed on the MES terminal",shorthand,
+Task_794,"non-standard mount the gearbox cover, hard to explain, just know it with hand tools",shorthand,
+Task_795,complex mount the gearbox cover,shorthand,knowledge
+Task_796,"fit and mount the bracket, as we normally do it",shorthand,complexity;tools
+Task_797,machine setup complex,incomplete,knowledge
+Task_798,"not too complex assembly job on line 2, as we normally do it torque wrench needed",shorthand,
+Task_799,Work order: assembly of the sub-module. Quick task. From experience,formal,tools
+Task_800,Work order: check tolerances on the CNC parts. Complex task,formal,knowledge
+Task_801,line changeover difficult torque wrench needed,incomplete,
+Task_802,"moderate fit and mount the bracket, the usual way",shorthand,tools
+Task_803,assembly job on line 2 standard,incomplete,knowledge;tools
+Task_804,"routine machine setup, like last time using the inspection software",shorthand,
+Task_805,review CNC parameters easy,incomplete,tools
+Task_806,Work order: mount the gearbox cover. Complex task. From experience,formal,tools
+Task_807,review CNC parameters,incomplete,complexity;tools
+Task_808,"normal assembly of the sub-module, needs a feel for it",shorthand,
+Task_809,"line changeover, documented procedure torque wrench needed",shorthand,complexity
+Task_810,fit and mount the bracket,incomplete,complexity;tools
+Task_811,Work order: fit and mount the bracket. Moderate task. Like last time,formal,tools
+Task_812,check tolerances on the CNC parts,shorthand,complexity;knowledge
+Task_813,"difficult assembly of the sub-module, the usual way",shorthand,
+Task_814,"tricky check tolerances on the CNC parts, the usual way on the MES terminal",shorthand,
+Task_815,defect classification standard on the MES terminal,incomplete,knowledge
+Task_816,Work order: check tolerances on the CNC parts. Tricky task. on the MES terminal,formal,knowledge
+Task_817,review CNC parameters tricky,incomplete,tools
+Task_818,setup and inspection of fixtures not too complex with hand tools,incomplete,
+Task_819,retool the press,incomplete,complexity;knowledge;tools
+Task_820,easy check tolerances on the CNC parts,shorthand,knowledge;tools
+Task_821,"tricky retool the press, the usual way",shorthand,tools
+Task_822,"standard line changeover, as we normally do it",shorthand,
+Task_823,"difficult defect classification, by touch",shorthand,
+Task_824,"easy machine setup, documented procedure",shorthand,
+Task_825,quality inspection of the batch complex,incomplete,knowledge;tools
+Task_826,"non-standard machine setup, per the manual torque wrench needed",shorthand,
+Task_827,mount the gearbox cover not too complex,incomplete,tools
+Task_828,Work order: assembly job on line 2. Complex task. Follow the sop. torque wrench needed,formal,
+Task_829,"quick quality inspection of the batch, documented procedure using the inspection software",shorthand,
+Task_830,Work order: setup and inspection of fixtures. Simple task. Like last time,formal,
+Task_831,review CNC parameters simple torque wrench needed,incomplete,
+Task_832,"check tolerances on the CNC parts, from experience",shorthand,complexity
+Task_833,"standard assembly job on line 2, like last time with hand tools",shorthand,
+Task_834,Work order: mount the gearbox cover. Not too complex task. As we normally do it. torque wrench needed,formal,
+Task_835,assembly of the sub-module quick,incomplete,tools
+Task_836,Work order: check tolerances on the CNC parts. Not too complex task. As in the spec sheet,formal,tools
+Task_837,Work order: inspect the parts for defects. Routine task. As we normally do it,formal,
+Task_838,assembly job on line 2 complex with hand tools,incomplete,
+Task_839,"normal fit and mount the bracket, as in the spec sheet torque wrench needed",shorthand,
+Task_840,"standard review CNC parameters, documented procedure on the MES terminal",shorthand,
+Task_841,"standard quality inspection of the batch, as in the spec sheet",shorthand,
+Task_842,routine assemble the housing,shorthand,knowledge
+Task_843,"not too complex assembly job on line 2, hard to explain, just know it torque wrench needed",shorthand,
+Task_844,machine setup,incomplete,complexity
+Task_845,defect classification,incomplete,complexity;knowledge;tools
+Task_846,Work order: retool the press. Simple task. Needs a feel for it. torque wrench needed,formal,
+Task_847,Work order: mount the gearbox cover. Non-standard task,formal,knowledge
+Task_848,mount the gearbox cover normal,incomplete,
+Task_849,check tolerances on the CNC parts routine,incomplete,knowledge
+Task_850,Work order: check tolerances on the CNC parts. Complex task. The usual way,formal,tools
+Task_851,assembly job on line 2,incomplete,complexity;tools
+Task_852,Work order: check tolerances on the CNC parts. Non-standard task. Follow the sop,formal,
+Task_853,inspect the parts for defects moderate using the inspection software,incomplete,
+Task_854,"non-standard assembly job on line 2, with hand tools",shorthand,knowledge
+Task_855,"mount the gearbox cover, follow the SOP",shorthand,complexity;tools
+Task_856,defect classification simple,incomplete,knowledge;tools
+Task_857,assembly job on line 2,incomplete,complexity;tools
+Task_858,Work order: line changeover. Tricky task. The usual way,formal,
+Task_859,"quick assembly of the sub-module, as we normally do it",shorthand,tools
+Task_860,Work order: assembly job on line 2. task. The usual way. torque wrench needed,formal,complexity
+Task_861,Work order: line changeover. Not too complex task. with hand tools,formal,knowledge
+Task_862,retool the press difficult using the inspection software,incomplete,
+Task_863,quality inspection of the batch difficult,incomplete,tools
+Task_864,assembly job on line 2 simple,incomplete,tools
+Task_865,Work order: fit and mount the bracket. Not too complex task. Needs a feel for it,formal,tools
+Task_866,"simple review CNC parameters, per the manual",shorthand,
+Task_867,"inspect the parts for defects, documented procedure on the MES terminal",shorthand,complexity
+Task_868,"machine setup, like last time",shorthand,complexity;tools
+Task_869,assembly of the sub-module easy,incomplete,knowledge;tools
+Task_870,machine setup,incomplete,complexity;knowledge;tools
+Task_871,mount the gearbox cover non-standard,incomplete,knowledge;tools
+Task_872,"normal machine setup, the usual way torque wrench needed",shorthand,
+Task_873,Work order: review CNC parameters. Non-standard task. Like last time. on the MES terminal,formal,
+Task_874,Work order: assembly job on line 2. Routine task,formal,knowledge;tools
+Task_875,Work order: review CNC parameters. Tricky task. using the inspection software,formal,knowledge
+Task_876,mount the gearbox cover difficult,incomplete,tools
+Task_877,retool the press not too complex on the MES terminal,incomplete,knowledge
+Task_878,Work order: check tolerances on the CNC parts. Moderate task. Documented procedure. using the inspection software,formal,
+Task_879,assembly of the sub-module moderate torque wrench needed,incomplete,knowledge
+Task_880,defect classification tricky,incomplete,tools
+Task_881,"defect classification, like last time",shorthand,complexity
+Task_882,Work order: setup and inspection of fixtures. task. As in the spec sheet,formal,complexity
+Task_883,assembly of the sub-module easy,incomplete,knowledge;tools
+Task_884,Work order: retool the press. Non-standard task. The usual way,formal,
+Task_885,"moderate assembly of the sub-module, hard to explain, just know it torque wrench needed",shorthand,
+Task_886,quality inspection of the batch using the inspection software,incomplete,complexity
+Task_887,"normal assembly of the sub-module, with hand tools",shorthand,knowledge
+Task_888,Work order: fit and mount the bracket. task. Needs a feel for it,formal,complexity;tools
+Task_889,"easy review CNC parameters, on the MES terminal",shorthand,knowledge
+Task_890,check tolerances on the CNC parts difficult,incomplete,tools
+Task_891,Work order: check tolerances on the CNC parts. Normal task. Documented procedure,formal,tools
+Task_892,setup and inspection of fixtures quick,incomplete,knowledge;tools
+Task_893,quality inspection of the batch difficult,incomplete,knowledge;tools
+Task_894,Work order: assembly of the sub-module. Normal task. From experience. torque wrench needed,formal,
+Task_895,defect classification on the MES terminal,incomplete,complexity
+Task_896,Work order: fit and mount the bracket. Not too complex task. As we normally do it,formal,tools
+Task_897,mount the gearbox cover,shorthand,complexity;knowledge
+Task_898,machine setup,incomplete,complexity;tools
+Task_899,fit and mount the bracket routine with hand tools,incomplete,
+Task_900,"quick changeover to the new variant, documented procedure",shorthand,
+Task_901,"easy inspect the parts for defects, documented procedure",shorthand,
+Task_902,retool the press simple,incomplete,tools
+Task_903,"not too complex assemble the housing, hard to explain, just know it torque wrench needed",shorthand,
+Task_904,Work order: retool the press. Routine task. Expert judgement needed,formal,tools
+Task_905,assemble the housing,incomplete,complexity
+Task_906,line changeover easy,incomplete,tools
+Task_907,Work order: quality inspection of the batch. Standard task. As we normally do it,formal,tools
+Task_908,"fit and mount the bracket, the usual way torque wrench needed",shorthand,complexity
+Task_909,setup and inspection of fixtures,incomplete,complexity;tools
+Task_910,"tricky check tolerances on the CNC parts, as we normally do it torque wrench needed",shorthand,
+Task_911,line changeover simple,incomplete,
+Task_912,"normal quality inspection of the batch, follow the SOP",shorthand,
+Task_913,check tolerances on the CNC parts normal,incomplete,knowledge
+Task_914,"check tolerances on the CNC parts, as we normally do it",shorthand,complexity
+Task_915,Work order: machine setup. Not too complex task. As in the spec sheet. torque wrench needed,formal,
+Task_916,line changeover using the inspection software,incomplete,complexity
+Task_917,Work order: retool the press. task. Like last time. on the MES terminal,formal,complexity
+Task_918,"quick quality inspection of the batch, needs a feel for it on the MES terminal",shorthand,
+Task_919,defect classification,incomplete,complexity
+Task_920,"routine assembly of the sub-module, documented procedure torque wrench needed",shorthand,
+Task_921,machine setup quick on the MES terminal,incomplete,
+Task_922,changeover to the new variant,incomplete,complexity;tools
+Task_923,Work order: changeover to the new variant. Non-standard task. Expert judgement needed. on the MES terminal,formal,
+Task_924,changeover to the new variant routine with hand tools,incomplete,knowledge
+Task_925,"complex line changeover, hard to explain, just know it using the inspection software",shorthand,
+Task_926,Work order: changeover to the new variant. Tricky task. using the inspection software,formal,knowledge
+Task_927,setup and inspection of fixtures routine,incomplete,
+Task_928,assemble the housing tricky,incomplete,tools
+Task_929,Work order: review CNC parameters. Easy task. From experience. with hand tools,formal,
+Task_930,"routine quality inspection of the batch, per the manual",shorthand,
+Task_931,"easy quality inspection of the batch, as we normally do it on the MES terminal",shorthand,
+Task_932,Work order: defect classification. Tricky task. using the inspection software,formal,knowledge
+Task_933,"easy mount the gearbox cover, hard to explain, just know it",shorthand,
+Task_934,"not too complex check tolerances on the CNC parts, follow the SOP using the inspection software",shorthand,
+Task_935,"standard quality inspection of the batch, follow the SOP torque wrench needed",shorthand,
+Task_936,setup and inspection of fixtures standard,incomplete,tools
+Task_937,quality inspection of the batch difficult using the inspection software,incomplete,
+Task_938,setup and inspection of fixtures difficult on the MES terminal,incomplete,
+Task_939,line changeover complex with hand tools,incomplete,
+Task_940,"quality inspection of the batch, on the MES terminal",shorthand,complexity;knowledge
+Task_941,standard quality inspection of the batch,shorthand,knowledge;tools
+Task_942,retool the press,incomplete,complexity;tools
+Task_943,"tricky review CNC parameters, per the manual",shorthand,tools
+Task_944,"standard setup and inspection of fixtures, the usual way torque wrench needed",shorthand,
+Task_945,"assembly job on line 2, from experience torque wrench needed",shorthand,complexity
+Task_946,"not too complex assembly job on line 2, per the manual",shorthand,
+Task_947,check tolerances on the CNC parts on the MES terminal,incomplete,complexity;knowledge
+Task_948,"routine setup and inspection of fixtures, expert judgement needed using the inspection software",shorthand,
+Task_949,Work order: assemble the housing. Tricky task. Per the manual. with hand tools,formal,
+Task_950,retool the press,incomplete,complexity;tools
+Task_951,Work order: line changeover. task. with hand tools,formal,complexity;knowledge
+Task_952,line changeover complex using the inspection software,incomplete,
+Task_953,line changeover,shorthand,complexity;knowledge
+Task_954,inspect the parts for defects difficult using the inspection software,incomplete,knowledge
+Task_955,"easy line changeover, like last time torque wrench needed",shorthand,
+Task_956,line changeover using the inspection software,incomplete,complexity;knowledge
+Task_957,changeover to the new variant not too complex,incomplete,tools
+Task_958,review CNC parameters,incomplete,complexity;tools
+Task_959,quality inspection of the batch tricky using the inspection software,incomplete,knowledge
+Task_960,"non-standard check tolerances on the CNC parts, from experience on the MES terminal",shorthand,
+Task_961,assemble the housing normal,incomplete,knowledge
+Task_962,"difficult quality inspection of the batch, like last time",shorthand,tools
+Task_963,line changeover,incomplete,complexity
+Task_964,"easy inspect the parts for defects, as we normally do it",shorthand,
+Task_965,changeover to the new variant normal on the MES terminal,incomplete,knowledge
+Task_966,Work order: assembly of the sub-module. Tricky task. Needs a feel for it. torque wrench needed,formal,
+Task_967,review CNC parameters complex,incomplete,knowledge
+Task_968,Work order: inspect the parts for defects. Moderate task. Expert judgement needed,formal,
+Task_969,defect classification easy on the MES terminal,incomplete,
+Task_970,changeover to the new variant normal,incomplete,tools
+Task_971,"normal line changeover, like last time torque wrench needed",shorthand,
+Task_972,"simple setup and inspection of fixtures, from experience with hand tools",shorthand,
+Task_973,assembly of the sub-module with hand tools,incomplete,complexity
+Task_974,"quick line changeover, from experience on the MES terminal",shorthand,
+Task_975,"complex mount the gearbox cover, from experience",shorthand,
+Task_976,machine setup quick with hand tools,incomplete,
+Task_977,review CNC parameters routine,incomplete,knowledge
+Task_978,Work order: assembly of the sub-module. Tricky task. As in the spec sheet. torque wrench needed,formal,
+Task_979,"tricky assembly job on line 2, documented procedure",shorthand,
+Task_980,setup and inspection of fixtures non-standard with hand tools,incomplete,
+Task_981,assemble the housing easy torque wrench needed,incomplete,knowledge
+Task_982,review CNC parameters difficult,incomplete,
+Task_983,"easy retool the press, the usual way with hand tools",shorthand,
+Task_984,fit and mount the bracket complex with hand tools,incomplete,
+Task_985,"routine setup and inspection of fixtures, follow the SOP with hand tools",shorthand,
+Task_986,retool the press complex,incomplete,
+Task_987,Work order: quality inspection of the batch. Easy task. using the inspection software,formal,knowledge
+Task_988,Work order: quality inspection of the batch. task. Per the manual,formal,complexity;tools
+Task_989,"assemble the housing, expert judgement needed",shorthand,complexity;tools
+Task_990,Work order: inspect the parts for defects. Routine task,formal,knowledge
+Task_991,quality inspection of the batch easy torque wrench needed,incomplete,
+Task_992,retool the press non-standard on the MES terminal,incomplete,knowledge
+Task_993,Work order: fit and mount the bracket. Tricky task. torque wrench needed,formal,knowledge
+Task_994,check tolerances on the CNC parts moderate,incomplete,tools
+Task_995,"standard defect classification, documented procedure on the MES terminal",shorthand,
+Task_996,"check tolerances on the CNC parts, documented procedure on the MES terminal",shorthand,complexity
+Task_997,"standard line changeover, like last time using the inspection software",shorthand,
+Task_998,"Work order: machine setup. Non-standard task. Hard to explain, just know it. with hand tools",formal,
+Task_999,"tricky defect classification, from experience on the MES terminal",shorthand,
+Task_1000,line changeover routine torque wrench needed,incomplete,knowledge
+Task_1001,Work order: mount the gearbox cover. Standard task. As we normally do it,formal,tools
+Task_1002,fit and mount the bracket not too complex on the MES terminal,incomplete,
+Task_1003,assemble the housing,incomplete,complexity
+Task_1004,Work order: machine setup. Simple task. Follow the sop. using the inspection software,formal,
+Task_1005,"non-standard machine setup, as we normally do it",shorthand,
+Task_1006,"non-standard machine setup, on the MES terminal",shorthand,knowledge
+Task_1007,check tolerances on the CNC parts tricky using the inspection software,incomplete,knowledge
+Task_1008,"normal quality inspection of the batch, as we normally do it",shorthand,tools
+Task_1009,"normal assembly of the sub-module, from experience torque wrench needed",shorthand,
+Task_1010,"complex machine setup, like last time",shorthand,
+Task_1011,Work order: assembly of the sub-module. Difficult task. By touch. torque wrench needed,formal,
+Task_1012,review CNC parameters on the MES terminal,incomplete,complexity;knowledge
+Task_1013,Work order: mount the gearbox cover. task. The usual way,formal,complexity
+Task_1014,"easy review CNC parameters, from experience using the inspection software",shorthand,
+Task_1015,"not too complex assembly of the sub-module, as we normally do it",shorthand,
+Task_1016,Work order: review CNC parameters. Easy task. As in the spec sheet. on the MES terminal,formal,
+Task_1017,tricky fit and mount the bracket,shorthand,knowledge;tools
+Task_1018,Work order: setup and inspection of fixtures. task. As in the spec sheet,formal,complexity;tools
+Task_1019,mount the gearbox cover moderate with hand tools,incomplete,
+Task_1020,normal assemble the housing,shorthand,knowledge
+Task_1021,non-standard line changeover,shorthand,knowledge
+Task_1022,Work order: line changeover. Moderate task. From experience,formal,
+Task_1023,Work order: line changeover. Moderate task. As in the spec sheet,formal,tools
+Task_1024,"simple assembly job on line 2, on the MES terminal",shorthand,knowledge
+Task_1025,review CNC parameters simple,incomplete,knowledge;tools
+Task_1026,fit and mount the bracket,incomplete,complexity;knowledge;tools
+Task_1027,defect classification,incomplete,complexity;knowledge
+Task_1028,Work order: inspect the parts for defects. Moderate task. As in the spec sheet. on the MES terminal,formal,
+Task_1029,Work order: retool the press. task. Expert judgement needed,formal,complexity
+Task_1030,"simple assemble the housing, torque wrench needed",shorthand,knowledge
+Task_1031,setup and inspection of fixtures,incomplete,complexity;tools
+Task_1032,assembly of the sub-module difficult with hand tools,incomplete,
+Task_1033,"difficult line changeover, as we normally do it using the inspection software",shorthand,
+Task_1034,review CNC parameters,incomplete,complexity
+Task_1035,"quality inspection of the batch, from experience",shorthand,complexity
+Task_1036,"simple review CNC parameters, per the manual",shorthand,tools
+Task_1037,review CNC parameters,incomplete,complexity;tools
+Task_1038,inspect the parts for defects not too complex,incomplete,tools
+Task_1039,"routine quality inspection of the batch, the usual way",shorthand,
+Task_1040,machine setup simple torque wrench needed,incomplete,
+Task_1041,"changeover to the new variant, documented procedure",shorthand,complexity
+Task_1042,quality inspection of the batch standard,incomplete,tools
+Task_1043,inspect the parts for defects tricky with hand tools,incomplete,
+Task_1044,"complex retool the press, from experience with hand tools",shorthand,
+Task_1045,defect classification on the MES terminal,incomplete,complexity
+Task_1046,assembly of the sub-module quick with hand tools,incomplete,
+Task_1047,changeover to the new variant,incomplete,complexity;knowledge;tools
+Task_1048,check tolerances on the CNC parts using the inspection software,incomplete,complexity
+Task_1049,check tolerances on the CNC parts difficult,incomplete,knowledge;tools
+Task_1050,"routine assembly job on line 2, torque wrench needed",shorthand,knowledge

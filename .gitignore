@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environments and secrets: never commit API keys or passwords
+.env
+.env.*
+*.key
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large or local-only files
+*.gguf
+models/
+results/tmp/
+
+# Run logs: contain local server paths; not part of the release
+/logs/

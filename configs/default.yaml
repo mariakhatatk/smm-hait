@@ -1,0 +1,101 @@
+# Default parameters of the SMM-HAIT model.
+# Every value comes from docs/ODD_model_specification.md (v0.3). The section is given in each comment.
+# Values marked "TO CONFIRM" are not fixed by the ODD yet; they need co-author approval before the final runs.
+
+run:
+  seeds: [1000, 1049]             # EVALUATION seeds for the paper results; not looked at before the design lock
+  dev_seeds: [100, 149]           # development seeds for design checks (seeds 0-9 were used in exploratory runs before 18 Nov 2026)
+  n_jobs: 8                       # parallel worker processes; kept low so the shared lab server stays usable
+  split_date: "2023-07-01"        # training/history before, simulation/test after; ODD §6.1
+  data: data/smm_task_performance_v2.csv
+  hidden_traits: data/generation_params.json   # environment only, never seen by the AI; ODD §5.1
+
+alignment:                        # ODD §5.4, §7
+  tau: 0.80                       # mismatch threshold
+  eta_h: 0.30                     # human update rate
+  eta_a: 0.30                     # AI update rate (eta_h + eta_a <= 1)
+  r_max: 3                        # max repair rounds
+  c_comm: 2.0                     # minutes per repair round
+  lambda_mem: tied_to_kappa       # alignment memory rate (Algorithm 3 line 18) = trust.kappa (decided 18 Nov 2026: no new free parameter); a number overrides it in sensitivity runs; 0 = no persistence
+  weights: [1.0, 1.0, 1.0, 0.5, 2.0]   # m1..m5, normalised in code; ODD §5.3
+
+mental_model:                     # ODD §5.3
+  complexity_map: {Easy: 0.2, Medium: 0.5, Hard: 0.8}
+  knowledge_map: {Explicit: 0.0, Implicit: 0.5, Tacit: 1.0}
+  confidence_map: {Low: 0.30, Medium: 0.55, High: 0.80}
+  trend_shift: {Improving: 0.10, Stable: 0.0, Declining: -0.10}
+  m5_difficulty_adjust: -0.30     # human m5 = confidence map - 0.3 * (m1 - 0.5)
+  human_bias_mean: -0.05          # self-report bias on strain (m4)
+  human_bias_sd: 0.05
+  ai_sensor_noise_sd: 0.05
+  capability_blend_kh: 0.5        # AI m3 = 0.5 * Beta mean + 0.5 * K_h
+
+use_case_2:                       # ODD §5.2, §7
+  theta: 0.85                     # similarity threshold
+  c_clar: 5.0                     # clarification cost (minutes)
+  k_nearest: 5
+  interpreter: "file:gemma4:12b"  # chosen 19 Nov 2026 (best on base and held-out wording, E6). Options: keyword = I0 (paper Eq. 27); "oracle" = true attributes; "file:<model>" = precomputed G1 (LLM) or I1 (embedding) from llm/outputs/ (variants: <variant>/llm/)
+
+decision:                         # ODD §5.5, §7
+  p_min: 0.35                     # reassign threshold
+  p_check: 0.55                   # AI-check threshold
+  delta_min: 0.10                 # minimum predicted gain to reassign
+  k_cand: 3
+  rho: 0.40                       # AI check catch rate (AI reliability)
+  c_reassign: 5.0
+  c_check: 3.0
+
+trust:                            # ODD §5.6, §7
+  kappa: 0.10
+  t0: 0.50
+  tce_window: 50
+
+knowledge_update:                 # ODD §5.7 (paper Eq. 14-15), §7
+  alpha: 0.05
+  beta: 0.05
+  gamma: 0.05
+  delta: 0.05
+  k_a0: 0.50
+  # K_h(0) = training-period mean accuracy / 100 (decided 18 Nov 2026; replaces paper Eq. 16)
+
+ai_learning:                      # ODD §2.2, §7
+  n_estimators: 300
+  min_samples_leaf: 5
+  class_weight: balanced
+  retrain_every: 50
+  window: expanding               # pilot: AUC 0.800 (expanding) vs 0.775 (300-task window); E0: no gain vs training once (0.797 vs 0.802)
+  beta_prior: [1, 1]
+
+knowledge_graph:                  # ODD §5.9, §7
+  enabled: true
+  c_ext: 4.0                      # externalization cost (minutes)
+  lambda_max: 0.5
+  v_min: 3
+  v_tol: 0.10
+  deprecation_window: 10
+  wilson_z: 1.0
+  epsilon_ext: 0.30               # SCENARIO ASSUMPTION; always also report 0.0
+
+use_case_3:                       # ODD §1.4
+  active: false                   # true only in the Use Case 3 experiment (E9)
+  departure_date: "2023-10-01"
+  n_departing_experts: 2
+  selection: most_tacit_episodes  # sensitivity run: random
+
+llm:                              # ODD §5.8. Decision 18 Nov 2026: Option B
+  backend: ollama                 # private user-space Ollama v0.40.16 in ~/ollama-local (the shared 0.30.10 cannot load Gemma 4)
+  host: "http://127.0.0.1:11500"  # private server port; the shared Ollama is on 11434
+  primary: "qwen3.6:27b"          # exact digest recorded at run time
+  second_family: "gemma4:31b"
+  size_study: ["gemma4:e4b", "gemma4:12b", "gemma4:31b"]
+  upper_bound: null               # not used
+  temperature: 0.0
+  seed: 2026
+  think: false                    # Qwen3.6 thinking mode off for structured extraction
+  embedding_baseline: "nomic-embed-text"   # I1 baseline (pulled 18 Nov 2026)
+
+heldout:                          # ODD §6.1 held-out regimes (experiment E5)
+  mode: none                      # none | unseen_workers (H1) | unseen_difficulty (H2) | reliability_shift (H3)
+  fold: 0                         # H1: which of 5 folds of 4 workers (sorted IDs) the AI never saw in training
+  rho_before: 0.6                 # H3: AI-check catch rate in the first half of the test period
+  rho_after: 0.2                  # H3: ... and in the second half

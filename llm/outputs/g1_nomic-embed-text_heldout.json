@@ -1,0 +1,18 @@
+{
+  "model": "nomic-embed-text",
+  "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "kind": "embedding",
+  "prompt_version": null,
+  "n": 1050,
+  "valid_share": 1.0,
+  "cached_replies": 0,
+  "wall_seconds": 0.4,
+  "accuracy_all_rows": {
+    "TaskType": 0.9171428571428571,
+    "TaskComplexity": 0.5628571428571428,
+    "KnowledgeType": 0.5085714285714286,
+    "ToolsUsed": 0.5057142857142857
+  },
+  "requests": "heldout",
+  "data_dir": "released dataset"
+}

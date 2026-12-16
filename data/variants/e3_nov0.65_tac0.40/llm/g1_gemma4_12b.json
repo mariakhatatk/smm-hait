@@ -1,0 +1,18 @@
+{
+  "model": "gemma4:12b",
+  "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+  "kind": "llm",
+  "prompt_version": "g-v1-2026-11-18",
+  "n": 1050,
+  "valid_share": 1.0,
+  "cached_replies": 1050,
+  "wall_seconds": 0.1,
+  "accuracy_all_rows": {
+    "TaskType": 0.9923809523809524,
+    "TaskComplexity": 0.6847619047619048,
+    "KnowledgeType": 0.6371428571428571,
+    "ToolsUsed": 0.7219047619047619
+  },
+  "requests": "base",
+  "data_dir": "data/variants/e3_nov0.65_tac0.40"
+}

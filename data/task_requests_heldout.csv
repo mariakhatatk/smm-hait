@@ -1,0 +1,1051 @@
+Task,request,register,dropped
+Task_1,"straightforward audit the lathe settings, how we always do it on the tablet terminal",shorthand,
+Task_2,swap the press dies light,incomplete,knowledge
+Task_3,"middling examine the batch for flaws, follow the drawing via the planning app",shorthand,
+Task_4,Work order: build up the gear unit. Typical task. Go by the sound. with spanners,formal,
+Task_5,Work order: measure the machined parts against limits. Intricate task. Written steps provided,formal,tools
+Task_6,"challenging verify the surface finish, checklist on the station",shorthand,
+Task_7,"awkward attach the cover plate, only the old hands know",shorthand,
+Task_8,Work order: verify the surface finish. Typical task. Checklist on the station. impact driver needed,formal,
+Task_9,Work order: join the frame parts. Straightforward task. Only the old hands know,formal,tools
+Task_10,"light put together the motor casing, practiced drill impact driver needed",shorthand,
+Task_11,sort scrap from good parts awkward,incomplete,tools
+Task_12,examine the batch for flaws awkward on the tablet terminal,incomplete,knowledge
+Task_13,"typical join the frame parts, you sense it in your fingers",shorthand,
+Task_14,"typical put together the motor casing, only the old hands know",shorthand,
+Task_15,Work order: swap the press dies. No-brainer task,formal,knowledge
+Task_16,put together the motor casing awkward,incomplete,knowledge;tools
+Task_17,"challenging attach the cover plate, practiced drill",shorthand,
+Task_18,Work order: join the frame parts. No-brainer task. Needs a trained eye. with spanners,formal,
+Task_19,attach the cover plate impact driver needed,incomplete,complexity
+Task_20,Work order: bolt the panel onto the chassis. Average task. impact driver needed,formal,knowledge
+Task_21,"challenging bolt the panel onto the chassis, you sense it in your fingers with spanners",shorthand,
+Task_22,Work order: verify the surface finish. Light task,formal,knowledge;tools
+Task_23,audit the lathe settings middling,incomplete,tools
+Task_24,Work order: swap the press dies. task. Habit of the team. on the tablet terminal,formal,complexity
+Task_25,Work order: measure the machined parts against limits. Basic task. Go by the sound. on the tablet terminal,formal,
+Task_26,"average convert the cell to variant B, work instruction available",shorthand,
+Task_27,challenging sort scrap from good parts,shorthand,knowledge
+Task_28,Work order: sort scrap from good parts. task. Practiced drill,formal,complexity;tools
+Task_29,re-rig the station and verify the jigs,incomplete,complexity;tools
+Task_30,Work order: build up the gear unit. Challenging task. with spanners,formal,knowledge
+Task_31,"regular build up the gear unit, written steps provided with spanners",shorthand,
+Task_32,"switch the line to the new product, only the old hands know impact driver needed",shorthand,complexity
+Task_33,"straightforward switch the line to the new product, go by the sound",shorthand,tools
+Task_34,Work order: convert the cell to variant B. No-brainer task. Checklist on the station,formal,
+Task_35,put together the motor casing light,incomplete,knowledge
+Task_36,Work order: swap the press dies. Challenging task. Only the old hands know,formal,tools
+Task_37,attach the cover plate light with spanners,incomplete,
+Task_38,verify the surface finish,incomplete,complexity
+Task_39,measure the machined parts against limits demanding,incomplete,tools
+Task_40,Work order: swap the press dies. Straightforward task. Practiced drill. on the tablet terminal,formal,
+Task_41,Work order: audit the lathe settings. Middling task. Checklist on the station. on the tablet terminal,formal,
+Task_42,Work order: bolt the panel onto the chassis. Challenging task. You sense it in your fingers. with spanners,formal,
+Task_43,"awkward swap the press dies, go by the sound",shorthand,
+Task_44,Work order: join the frame parts. Typical task. You sense it in your fingers. impact driver needed,formal,
+Task_45,"basic sort scrap from good parts, same as yesterday via the planning app",shorthand,
+Task_46,Work order: measure the machined parts against limits. Light task. You sense it in your fingers,formal,tools
+Task_47,"attach the cover plate, with spanners",shorthand,complexity;knowledge
+Task_48,Work order: verify the surface finish. No-brainer task. Work instruction available. via the planning app,formal,
+Task_49,examine the batch for flaws demanding via the planning app,incomplete,
+Task_50,"challenging attach the cover plate, how we always do it",shorthand,
+Task_51,Work order: build up the gear unit. Light task. Needs a trained eye,formal,tools
+Task_52,switch the line to the new product awkward,incomplete,tools
+Task_53,Work order: sort scrap from good parts. Light task. How we always do it,formal,tools
+Task_54,Work order: bolt the panel onto the chassis. Average task. Only the old hands know. impact driver needed,formal,
+Task_55,attach the cover plate typical impact driver needed,incomplete,knowledge
+Task_56,prepare the machine for the next run on the tablet terminal,incomplete,complexity;knowledge
+Task_57,verify the surface finish on the tablet terminal,incomplete,complexity;knowledge
+Task_58,Work order: verify the surface finish. Straightforward task. Go by the sound,formal,
+Task_59,examine the batch for flaws straightforward via the planning app,incomplete,
+Task_60,demanding convert the cell to variant B,shorthand,knowledge;tools
+Task_61,Work order: join the frame parts. No-brainer task. Only the old hands know. impact driver needed,formal,
+Task_62,join the frame parts typical,incomplete,tools
+Task_63,"regular bolt the panel onto the chassis, practiced drill with spanners",shorthand,
+Task_64,attach the cover plate regular with spanners,incomplete,
+Task_65,"no-brainer audit the lathe settings, work instruction available via the planning app",shorthand,
+Task_66,"swap the press dies, written steps provided",shorthand,complexity;tools
+Task_67,Work order: sort scrap from good parts. Middling task. Checklist on the station. via the planning app,formal,
+Task_68,basic measure the machined parts against limits,shorthand,knowledge
+Task_69,"no-brainer audit the lathe settings, on the tablet terminal",shorthand,knowledge
+Task_70,join the frame parts,incomplete,complexity
+Task_71,Work order: join the frame parts. Typical task. Follow the drawing. impact driver needed,formal,
+Task_72,Work order: attach the cover plate. Middling task. via the planning app,formal,knowledge
+Task_73,"basic bolt the panel onto the chassis, habit of the team",shorthand,tools
+Task_74,"middling prepare the machine for the next run, you sense it in your fingers via the planning app",shorthand,
+Task_75,"challenging join the frame parts, how we always do it with spanners",shorthand,
+Task_76,"convert the cell to variant B, impact driver needed",shorthand,complexity;knowledge
+Task_77,"basic join the frame parts, same as yesterday impact driver needed",shorthand,
+Task_78,average put together the motor casing,shorthand,knowledge
+Task_79,Work order: re-rig the station and verify the jigs. Regular task. on the tablet terminal,formal,knowledge
+Task_80,attach the cover plate,incomplete,complexity;knowledge;tools
+Task_81,Work order: join the frame parts. Demanding task,formal,knowledge;tools
+Task_82,"audit the lathe settings, you sense it in your fingers",shorthand,complexity
+Task_83,"middling switch the line to the new product, checklist on the station with spanners",shorthand,
+Task_84,examine the batch for flaws intricate via the planning app,incomplete,knowledge
+Task_85,"examine the batch for flaws, only the old hands know",shorthand,complexity
+Task_86,Work order: attach the cover plate. Basic task. Go by the sound. with spanners,formal,
+Task_87,"average audit the lathe settings, same as yesterday on the tablet terminal",shorthand,
+Task_88,"no-brainer verify the surface finish, via the planning app",shorthand,knowledge
+Task_89,convert the cell to variant B basic impact driver needed,incomplete,knowledge
+Task_90,switch the line to the new product,incomplete,complexity;tools
+Task_91,Work order: measure the machined parts against limits. Intricate task,formal,knowledge
+Task_92,"audit the lathe settings, work instruction available via the planning app",shorthand,complexity
+Task_93,convert the cell to variant B average,incomplete,
+Task_94,"re-rig the station and verify the jigs, checklist on the station",shorthand,complexity
+Task_95,switch the line to the new product,incomplete,complexity;knowledge;tools
+Task_96,"straightforward measure the machined parts against limits, work instruction available on the tablet terminal",shorthand,
+Task_97,put together the motor casing awkward with spanners,incomplete,
+Task_98,Work order: swap the press dies. No-brainer task. Only the old hands know. impact driver needed,formal,
+Task_99,examine the batch for flaws light,incomplete,tools
+Task_100,re-rig the station and verify the jigs light with spanners,incomplete,knowledge
+Task_101,Work order: examine the batch for flaws. Regular task,formal,knowledge
+Task_102,Work order: join the frame parts. Middling task. on the tablet terminal,formal,knowledge
+Task_103,Work order: convert the cell to variant B. Average task. Written steps provided. with spanners,formal,
+Task_104,Work order: put together the motor casing. No-brainer task. Work instruction available,formal,
+Task_105,"awkward convert the cell to variant B, checklist on the station on the tablet terminal",shorthand,
+Task_106,"middling prepare the machine for the next run, checklist on the station",shorthand,
+Task_107,measure the machined parts against limits demanding on the tablet terminal,incomplete,
+Task_108,"regular prepare the machine for the next run, follow the drawing",shorthand,
+Task_109,measure the machined parts against limits challenging,incomplete,tools
+Task_110,Work order: switch the line to the new product. Regular task. How we always do it,formal,tools
+Task_111,Work order: sort scrap from good parts. Light task. Practiced drill. via the planning app,formal,
+Task_112,Work order: prepare the machine for the next run. task,formal,complexity;knowledge
+Task_113,re-rig the station and verify the jigs,incomplete,complexity
+Task_114,Work order: bolt the panel onto the chassis. Light task. Practiced drill. with spanners,formal,
+Task_115,Work order: audit the lathe settings. Intricate task,formal,knowledge
+Task_116,sort scrap from good parts typical impact driver needed,incomplete,
+Task_117,Work order: measure the machined parts against limits. Basic task. Only the old hands know. via the planning app,formal,
+Task_118,build up the gear unit with spanners,incomplete,complexity
+Task_119,Work order: re-rig the station and verify the jigs. Basic task. Only the old hands know. with spanners,formal,
+Task_120,swap the press dies basic,incomplete,knowledge;tools
+Task_121,Work order: switch the line to the new product. task. Only the old hands know. via the planning app,formal,complexity
+Task_122,measure the machined parts against limits basic,incomplete,knowledge
+Task_123,"typical measure the machined parts against limits, follow the drawing via the planning app",shorthand,
+Task_124,attach the cover plate awkward,incomplete,
+Task_125,Work order: swap the press dies. Light task. impact driver needed,formal,knowledge
+Task_126,join the frame parts impact driver needed,incomplete,complexity
+Task_127,no-brainer verify the surface finish,shorthand,knowledge
+Task_128,build up the gear unit with spanners,incomplete,complexity
+Task_129,"light put together the motor casing, only the old hands know",shorthand,
+Task_130,verify the surface finish via the planning app,incomplete,complexity
+Task_131,"basic build up the gear unit, checklist on the station on the tablet terminal",shorthand,
+Task_132,Work order: audit the lathe settings. task. Written steps provided,formal,complexity
+Task_133,Work order: prepare the machine for the next run. Middling task. Habit of the team. via the planning app,formal,
+Task_134,bolt the panel onto the chassis,incomplete,complexity;tools
+Task_135,audit the lathe settings demanding,incomplete,tools
+Task_136,Work order: sort scrap from good parts. Regular task. Written steps provided. on the tablet terminal,formal,
+Task_137,"basic audit the lathe settings, follow the drawing",shorthand,
+Task_138,"sort scrap from good parts, via the planning app",shorthand,complexity;knowledge
+Task_139,"intricate put together the motor casing, you sense it in your fingers on the tablet terminal",shorthand,
+Task_140,Work order: attach the cover plate. Intricate task. Only the old hands know,formal,
+Task_141,"no-brainer put together the motor casing, work instruction available",shorthand,tools
+Task_142,Work order: sort scrap from good parts. task,formal,complexity;knowledge
+Task_143,"no-brainer bolt the panel onto the chassis, how we always do it impact driver needed",shorthand,
+Task_144,"light re-rig the station and verify the jigs, written steps provided",shorthand,
+Task_145,Work order: audit the lathe settings. Challenging task. Needs a trained eye,formal,
+Task_146,Work order: swap the press dies. Middling task. Checklist on the station,formal,
+Task_147,prepare the machine for the next run typical via the planning app,incomplete,
+Task_148,Work order: attach the cover plate. Challenging task. Practiced drill,formal,
+Task_149,"average examine the batch for flaws, habit of the team on the tablet terminal",shorthand,
+Task_150,"regular examine the batch for flaws, you sense it in your fingers",shorthand,
+Task_151,sort scrap from good parts no-brainer,incomplete,tools
+Task_152,measure the machined parts against limits demanding via the planning app,incomplete,
+Task_153,re-rig the station and verify the jigs typical,incomplete,knowledge;tools
+Task_154,"straightforward join the frame parts, follow the drawing impact driver needed",shorthand,
+Task_155,Work order: attach the cover plate. Straightforward task. impact driver needed,formal,knowledge
+Task_156,swap the press dies on the tablet terminal,incomplete,complexity
+Task_157,Work order: audit the lathe settings. task. on the tablet terminal,formal,complexity;knowledge
+Task_158,"straightforward put together the motor casing, you sense it in your fingers",shorthand,tools
+Task_159,Work order: build up the gear unit. No-brainer task. Needs a trained eye,formal,
+Task_160,Work order: sort scrap from good parts. Challenging task. You sense it in your fingers. via the planning app,formal,
+Task_161,attach the cover plate typical,incomplete,tools
+Task_162,"regular bolt the panel onto the chassis, via the planning app",shorthand,knowledge
+Task_163,"prepare the machine for the next run, via the planning app",shorthand,complexity;knowledge
+Task_164,re-rig the station and verify the jigs straightforward,incomplete,knowledge
+Task_165,Work order: sort scrap from good parts. No-brainer task. Only the old hands know. with spanners,formal,
+Task_166,examine the batch for flaws intricate,incomplete,tools
+Task_167,audit the lathe settings demanding via the planning app,incomplete,
+Task_168,"intricate measure the machined parts against limits, written steps provided via the planning app",shorthand,
+Task_169,sort scrap from good parts no-brainer,incomplete,
+Task_170,"verify the surface finish, you sense it in your fingers",shorthand,complexity;tools
+Task_171,"intricate measure the machined parts against limits, on the tablet terminal",shorthand,knowledge
+Task_172,"no-brainer build up the gear unit, with spanners",shorthand,knowledge
+Task_173,bolt the panel onto the chassis impact driver needed,incomplete,complexity
+Task_174,awkward audit the lathe settings,shorthand,knowledge
+Task_175,"challenging convert the cell to variant B, work instruction available",shorthand,
+Task_176,Work order: build up the gear unit. Awkward task. Habit of the team,formal,
+Task_177,"typical verify the surface finish, only the old hands know",shorthand,
+Task_178,Work order: switch the line to the new product. Average task. via the planning app,formal,knowledge
+Task_179,"join the frame parts, go by the sound with spanners",shorthand,complexity
+Task_180,Work order: build up the gear unit. Basic task. You sense it in your fingers,formal,
+Task_181,prepare the machine for the next run on the tablet terminal,incomplete,complexity;knowledge
+Task_182,"bolt the panel onto the chassis, only the old hands know on the tablet terminal",shorthand,complexity
+Task_183,examine the batch for flaws,incomplete,complexity;tools
+Task_184,Work order: attach the cover plate. Challenging task. Practiced drill. impact driver needed,formal,
+Task_185,"put together the motor casing, you sense it in your fingers",shorthand,complexity
+Task_186,sort scrap from good parts straightforward,incomplete,tools
+Task_187,"join the frame parts, practiced drill impact driver needed",shorthand,complexity
+Task_188,Work order: build up the gear unit. Challenging task. Work instruction available,formal,tools
+Task_189,"re-rig the station and verify the jigs, how we always do it",shorthand,complexity;tools
+Task_190,Work order: build up the gear unit. Demanding task. You sense it in your fingers. with spanners,formal,
+Task_191,"regular build up the gear unit, with spanners",shorthand,knowledge
+Task_192,"regular verify the surface finish, practiced drill impact driver needed",shorthand,
+Task_193,Work order: bolt the panel onto the chassis. task. Work instruction available. with spanners,formal,complexity
+Task_194,"sort scrap from good parts, checklist on the station on the tablet terminal",shorthand,complexity
+Task_195,re-rig the station and verify the jigs regular with spanners,incomplete,knowledge
+Task_196,"straightforward switch the line to the new product, only the old hands know with spanners",shorthand,
+Task_197,Work order: audit the lathe settings. Light task. You sense it in your fingers,formal,tools
+Task_198,Work order: build up the gear unit. Basic task. How we always do it. impact driver needed,formal,
+Task_199,verify the surface finish light,incomplete,
+Task_200,examine the batch for flaws demanding,incomplete,tools
+Task_201,"verify the surface finish, work instruction available",shorthand,complexity;tools
+Task_202,"bolt the panel onto the chassis, practiced drill",shorthand,complexity;tools
+Task_203,"average re-rig the station and verify the jigs, how we always do it",shorthand,tools
+Task_204,convert the cell to variant B,incomplete,complexity;knowledge;tools
+Task_205,sort scrap from good parts,incomplete,complexity;knowledge;tools
+Task_206,"build up the gear unit, habit of the team",shorthand,complexity;tools
+Task_207,Work order: attach the cover plate. Challenging task. Same as yesterday,formal,
+Task_208,"re-rig the station and verify the jigs, only the old hands know",shorthand,complexity
+Task_209,prepare the machine for the next run light on the tablet terminal,incomplete,
+Task_210,Work order: audit the lathe settings. Intricate task. Work instruction available,formal,
+Task_211,Work order: audit the lathe settings. Light task. How we always do it,formal,
+Task_212,"average re-rig the station and verify the jigs, checklist on the station via the planning app",shorthand,
+Task_213,"demanding audit the lathe settings, practiced drill",shorthand,tools
+Task_214,measure the machined parts against limits light,incomplete,knowledge;tools
+Task_215,verify the surface finish regular on the tablet terminal,incomplete,
+Task_216,Work order: put together the motor casing. Intricate task. Habit of the team. impact driver needed,formal,
+Task_217,put together the motor casing impact driver needed,incomplete,complexity;knowledge
+Task_218,awkward sort scrap from good parts,shorthand,knowledge;tools
+Task_219,"average verify the surface finish, work instruction available",shorthand,
+Task_220,Work order: examine the batch for flaws. Challenging task. How we always do it,formal,
+Task_221,re-rig the station and verify the jigs,incomplete,complexity
+Task_222,Work order: re-rig the station and verify the jigs. task. How we always do it. impact driver needed,formal,complexity
+Task_223,Work order: switch the line to the new product. Light task. Work instruction available. on the tablet terminal,formal,
+Task_224,join the frame parts,incomplete,complexity;tools
+Task_225,join the frame parts,incomplete,complexity;knowledge;tools
+Task_226,Work order: attach the cover plate. Demanding task. Practiced drill. with spanners,formal,
+Task_227,bolt the panel onto the chassis straightforward,incomplete,knowledge
+Task_228,switch the line to the new product no-brainer,incomplete,knowledge;tools
+Task_229,re-rig the station and verify the jigs intricate,incomplete,knowledge;tools
+Task_230,measure the machined parts against limits,incomplete,complexity
+Task_231,Work order: re-rig the station and verify the jigs. Basic task. via the planning app,formal,knowledge
+Task_232,Work order: sort scrap from good parts. No-brainer task. Habit of the team. with spanners,formal,
+Task_233,sort scrap from good parts demanding,incomplete,
+Task_234,"no-brainer verify the surface finish, follow the drawing via the planning app",shorthand,
+Task_235,"average put together the motor casing, with spanners",shorthand,knowledge
+Task_236,"typical re-rig the station and verify the jigs, written steps provided",shorthand,
+Task_237,"awkward switch the line to the new product, only the old hands know impact driver needed",shorthand,
+Task_238,Work order: examine the batch for flaws. Basic task. Written steps provided,formal,
+Task_239,Work order: put together the motor casing. No-brainer task,formal,knowledge;tools
+Task_240,verify the surface finish basic,incomplete,knowledge;tools
+Task_241,Work order: sort scrap from good parts. Demanding task. Work instruction available. on the tablet terminal,formal,
+Task_242,"challenging convert the cell to variant B, you sense it in your fingers with spanners",shorthand,
+Task_243,"average join the frame parts, needs a trained eye via the planning app",shorthand,
+Task_244,Work order: prepare the machine for the next run. Middling task. Only the old hands know. via the planning app,formal,
+Task_245,measure the machined parts against limits no-brainer,incomplete,
+Task_246,Work order: attach the cover plate. No-brainer task. Same as yesterday. with spanners,formal,
+Task_247,"straightforward switch the line to the new product, practiced drill via the planning app",shorthand,
+Task_248,"straightforward bolt the panel onto the chassis, how we always do it on the tablet terminal",shorthand,
+Task_249,sort scrap from good parts no-brainer,incomplete,tools
+Task_250,"no-brainer join the frame parts, same as yesterday",shorthand,
+Task_251,put together the motor casing awkward impact driver needed,incomplete,
+Task_252,Work order: measure the machined parts against limits. Intricate task. on the tablet terminal,formal,knowledge
+Task_253,sort scrap from good parts basic,incomplete,tools
+Task_254,Work order: verify the surface finish. Average task. Practiced drill. via the planning app,formal,
+Task_255,examine the batch for flaws on the tablet terminal,incomplete,complexity;knowledge
+Task_256,Work order: prepare the machine for the next run. task. Same as yesterday. on the tablet terminal,formal,complexity
+Task_257,Work order: swap the press dies. task. Practiced drill,formal,complexity
+Task_258,Work order: put together the motor casing. No-brainer task. Follow the drawing,formal,
+Task_259,Work order: build up the gear unit. Typical task. You sense it in your fingers,formal,tools
+Task_260,sort scrap from good parts basic on the tablet terminal,incomplete,knowledge
+Task_261,"awkward convert the cell to variant B, needs a trained eye",shorthand,tools
+Task_262,Work order: sort scrap from good parts. Challenging task. Written steps provided,formal,
+Task_263,examine the batch for flaws intricate on the tablet terminal,incomplete,
+Task_264,measure the machined parts against limits,incomplete,complexity;tools
+Task_265,Work order: attach the cover plate. Basic task. Work instruction available. with spanners,formal,
+Task_266,challenging verify the surface finish,shorthand,knowledge
+Task_267,verify the surface finish on the tablet terminal,incomplete,complexity;knowledge
+Task_268,Work order: join the frame parts. Challenging task. Work instruction available. on the tablet terminal,formal,
+Task_269,bolt the panel onto the chassis with spanners,incomplete,complexity
+Task_270,Work order: bolt the panel onto the chassis. Demanding task. with spanners,formal,knowledge
+Task_271,switch the line to the new product,shorthand,complexity;knowledge
+Task_272,"average put together the motor casing, same as yesterday impact driver needed",shorthand,
+Task_273,"light measure the machined parts against limits, work instruction available",shorthand,tools
+Task_274,"demanding put together the motor casing, work instruction available",shorthand,tools
+Task_275,join the frame parts light,incomplete,knowledge
+Task_276,Work order: put together the motor casing. task. Work instruction available. with spanners,formal,complexity
+Task_277,re-rig the station and verify the jigs via the planning app,incomplete,complexity
+Task_278,prepare the machine for the next run demanding on the tablet terminal,incomplete,knowledge
+Task_279,"straightforward bolt the panel onto the chassis, follow the drawing",shorthand,tools
+Task_280,prepare the machine for the next run middling,incomplete,
+Task_281,bolt the panel onto the chassis,incomplete,complexity;tools
+Task_282,Work order: re-rig the station and verify the jigs. Basic task. Same as yesterday. via the planning app,formal,
+Task_283,sort scrap from good parts,incomplete,complexity;tools
+Task_284,"challenging build up the gear unit, how we always do it with spanners",shorthand,
+Task_285,examine the batch for flaws,incomplete,complexity;knowledge;tools
+Task_286,"join the frame parts, habit of the team",shorthand,complexity
+Task_287,Work order: put together the motor casing. Awkward task. You sense it in your fingers,formal,
+Task_288,"demanding build up the gear unit, practiced drill",shorthand,
+Task_289,Work order: verify the surface finish. Demanding task. Written steps provided. on the tablet terminal,formal,
+Task_290,put together the motor casing,incomplete,complexity;tools
+Task_291,measure the machined parts against limits light,incomplete,knowledge;tools
+Task_292,"basic bolt the panel onto the chassis, you sense it in your fingers",shorthand,tools
+Task_293,Work order: join the frame parts. Straightforward task,formal,knowledge;tools
+Task_294,Work order: examine the batch for flaws. task. Follow the drawing. via the planning app,formal,complexity
+Task_295,sort scrap from good parts via the planning app,incomplete,complexity
+Task_296,"average attach the cover plate, habit of the team",shorthand,
+Task_297,Work order: prepare the machine for the next run. Demanding task. Checklist on the station,formal,
+Task_298,convert the cell to variant B middling,incomplete,knowledge
+Task_299,switch the line to the new product basic,incomplete,tools
+Task_300,Work order: attach the cover plate. Intricate task. Only the old hands know,formal,tools
+Task_301,Work order: convert the cell to variant B. Typical task,formal,knowledge
+Task_302,Work order: verify the surface finish. No-brainer task. Follow the drawing. on the tablet terminal,formal,
+Task_303,switch the line to the new product demanding,incomplete,tools
+Task_304,"regular build up the gear unit, follow the drawing impact driver needed",shorthand,
+Task_305,Work order: re-rig the station and verify the jigs. Middling task,formal,knowledge
+Task_306,"prepare the machine for the next run, you sense it in your fingers via the planning app",shorthand,complexity
+Task_307,"regular switch the line to the new product, needs a trained eye",shorthand,tools
+Task_308,join the frame parts typical,incomplete,knowledge
+Task_309,Work order: re-rig the station and verify the jigs. Light task,formal,knowledge;tools
+Task_310,"awkward swap the press dies, same as yesterday",shorthand,tools
+Task_311,build up the gear unit regular,incomplete,knowledge;tools
+Task_312,switch the line to the new product on the tablet terminal,incomplete,complexity
+Task_313,Work order: prepare the machine for the next run. Awkward task. Only the old hands know,formal,
+Task_314,Work order: examine the batch for flaws. Middling task,formal,knowledge
+Task_315,Work order: measure the machined parts against limits. Demanding task. You sense it in your fingers. via the planning app,formal,
+Task_316,"light put together the motor casing, go by the sound with spanners",shorthand,
+Task_317,Work order: prepare the machine for the next run. Basic task. Checklist on the station,formal,
+Task_318,"typical measure the machined parts against limits, work instruction available",shorthand,tools
+Task_319,put together the motor casing,incomplete,complexity
+Task_320,re-rig the station and verify the jigs on the tablet terminal,incomplete,complexity
+Task_321,join the frame parts,incomplete,complexity;tools
+Task_322,bolt the panel onto the chassis,incomplete,complexity
+Task_323,"straightforward bolt the panel onto the chassis, habit of the team",shorthand,
+Task_324,Work order: join the frame parts. Straightforward task. Checklist on the station,formal,
+Task_325,"typical bolt the panel onto the chassis, with spanners",shorthand,knowledge
+Task_326,Work order: bolt the panel onto the chassis. Intricate task. Same as yesterday. impact driver needed,formal,
+Task_327,Work order: measure the machined parts against limits. Basic task. on the tablet terminal,formal,knowledge
+Task_328,join the frame parts average,incomplete,tools
+Task_329,attach the cover plate regular,incomplete,tools
+Task_330,Work order: audit the lathe settings. Average task. Follow the drawing. on the tablet terminal,formal,
+Task_331,"swap the press dies, follow the drawing with spanners",shorthand,complexity
+Task_332,swap the press dies,incomplete,complexity;knowledge
+Task_333,"demanding bolt the panel onto the chassis, needs a trained eye",shorthand,tools
+Task_334,Work order: switch the line to the new product. Awkward task. How we always do it. on the tablet terminal,formal,
+Task_335,awkward build up the gear unit,shorthand,knowledge
+Task_336,Work order: switch the line to the new product. Typical task. How we always do it. via the planning app,formal,
+Task_337,Work order: put together the motor casing. No-brainer task. Habit of the team. impact driver needed,formal,
+Task_338,"regular build up the gear unit, only the old hands know impact driver needed",shorthand,
+Task_339,"build up the gear unit, practiced drill",shorthand,complexity
+Task_340,"average re-rig the station and verify the jigs, go by the sound impact driver needed",shorthand,
+Task_341,Work order: build up the gear unit. Average task. Checklist on the station. impact driver needed,formal,
+Task_342,Work order: re-rig the station and verify the jigs. Light task. Follow the drawing. on the tablet terminal,formal,
+Task_343,"light put together the motor casing, with spanners",shorthand,knowledge
+Task_344,swap the press dies,incomplete,complexity;knowledge;tools
+Task_345,Work order: prepare the machine for the next run. task,formal,complexity;knowledge
+Task_346,"intricate swap the press dies, checklist on the station impact driver needed",shorthand,
+Task_347,Work order: re-rig the station and verify the jigs. Intricate task. Written steps provided. impact driver needed,formal,
+Task_348,switch the line to the new product straightforward,incomplete,tools
+Task_349,"bolt the panel onto the chassis, only the old hands know",shorthand,complexity
+Task_350,Work order: convert the cell to variant B. No-brainer task. Only the old hands know. via the planning app,formal,
+Task_351,"demanding bolt the panel onto the chassis, how we always do it",shorthand,
+Task_352,attach the cover plate demanding,incomplete,tools
+Task_353,"awkward build up the gear unit, follow the drawing via the planning app",shorthand,
+Task_354,"switch the line to the new product, same as yesterday",shorthand,complexity
+Task_355,bolt the panel onto the chassis no-brainer,incomplete,knowledge;tools
+Task_356,join the frame parts no-brainer on the tablet terminal,incomplete,knowledge
+Task_357,Work order: switch the line to the new product. Regular task. Practiced drill. via the planning app,formal,
+Task_358,Work order: attach the cover plate. task. Practiced drill. impact driver needed,formal,complexity
+Task_359,awkward convert the cell to variant B,shorthand,knowledge
+Task_360,bolt the panel onto the chassis typical impact driver needed,incomplete,knowledge
+Task_361,swap the press dies average via the planning app,incomplete,
+Task_362,measure the machined parts against limits typical,incomplete,
+Task_363,"regular measure the machined parts against limits, via the planning app",shorthand,knowledge
+Task_364,"challenging convert the cell to variant B, practiced drill",shorthand,
+Task_365,"basic prepare the machine for the next run, impact driver needed",shorthand,knowledge
+Task_366,Work order: build up the gear unit. Intricate task,formal,knowledge;tools
+Task_367,"no-brainer measure the machined parts against limits, checklist on the station on the tablet terminal",shorthand,
+Task_368,Work order: switch the line to the new product. Demanding task. Checklist on the station. on the tablet terminal,formal,
+Task_369,"put together the motor casing, needs a trained eye",shorthand,complexity;tools
+Task_370,awkward build up the gear unit,shorthand,knowledge
+Task_371,"join the frame parts, only the old hands know impact driver needed",shorthand,complexity
+Task_372,"awkward convert the cell to variant B, impact driver needed",shorthand,knowledge
+Task_373,Work order: audit the lathe settings. Demanding task. Work instruction available,formal,
+Task_374,Work order: join the frame parts. Awkward task. with spanners,formal,knowledge
+Task_375,"demanding attach the cover plate, work instruction available",shorthand,
+Task_376,"challenging convert the cell to variant B, you sense it in your fingers with spanners",shorthand,
+Task_377,join the frame parts middling with spanners,incomplete,
+Task_378,Work order: verify the surface finish. Regular task. Written steps provided,formal,tools
+Task_379,"convert the cell to variant B, go by the sound impact driver needed",shorthand,complexity
+Task_380,Work order: verify the surface finish. Middling task. Checklist on the station,formal,tools
+Task_381,Work order: convert the cell to variant B. task. Same as yesterday. impact driver needed,formal,complexity
+Task_382,switch the line to the new product intricate,incomplete,tools
+Task_383,"typical prepare the machine for the next run, habit of the team impact driver needed",shorthand,
+Task_384,"attach the cover plate, habit of the team with spanners",shorthand,complexity
+Task_385,measure the machined parts against limits intricate,incomplete,tools
+Task_386,swap the press dies demanding,incomplete,knowledge;tools
+Task_387,Work order: re-rig the station and verify the jigs. Awkward task. Follow the drawing,formal,
+Task_388,re-rig the station and verify the jigs average,incomplete,tools
+Task_389,regular put together the motor casing,shorthand,knowledge;tools
+Task_390,Work order: prepare the machine for the next run. Straightforward task. Work instruction available. impact driver needed,formal,
+Task_391,Work order: swap the press dies. Middling task,formal,knowledge;tools
+Task_392,"regular measure the machined parts against limits, work instruction available on the tablet terminal",shorthand,
+Task_393,"average sort scrap from good parts, written steps provided",shorthand,
+Task_394,Work order: sort scrap from good parts. Challenging task. Go by the sound,formal,tools
+Task_395,swap the press dies challenging via the planning app,incomplete,knowledge
+Task_396,"no-brainer join the frame parts, how we always do it impact driver needed",shorthand,
+Task_397,"awkward examine the batch for flaws, on the tablet terminal",shorthand,knowledge
+Task_398,Work order: swap the press dies. Awkward task. Habit of the team. on the tablet terminal,formal,
+Task_399,"intricate switch the line to the new product, needs a trained eye",shorthand,
+Task_400,re-rig the station and verify the jigs with spanners,incomplete,complexity;knowledge
+Task_401,sort scrap from good parts no-brainer,incomplete,
+Task_402,Work order: sort scrap from good parts. Demanding task. on the tablet terminal,formal,knowledge
+Task_403,Work order: verify the surface finish. Demanding task. Written steps provided,formal,tools
+Task_404,re-rig the station and verify the jigs,incomplete,complexity;tools
+Task_405,Work order: join the frame parts. task. How we always do it. with spanners,formal,complexity
+Task_406,swap the press dies regular via the planning app,incomplete,knowledge
+Task_407,put together the motor casing,incomplete,complexity;knowledge;tools
+Task_408,Work order: convert the cell to variant B. Demanding task. How we always do it. impact driver needed,formal,
+Task_409,attach the cover plate basic,incomplete,tools
+Task_410,Work order: re-rig the station and verify the jigs. Intricate task. impact driver needed,formal,knowledge
+Task_411,"challenging build up the gear unit, how we always do it on the tablet terminal",shorthand,
+Task_412,attach the cover plate typical with spanners,incomplete,
+Task_413,convert the cell to variant B straightforward impact driver needed,incomplete,knowledge
+Task_414,Work order: audit the lathe settings. No-brainer task. Habit of the team. via the planning app,formal,
+Task_415,prepare the machine for the next run typical with spanners,incomplete,knowledge
+Task_416,Work order: convert the cell to variant B. task. Needs a trained eye. impact driver needed,formal,complexity
+Task_417,examine the batch for flaws,incomplete,complexity;tools
+Task_418,examine the batch for flaws light,incomplete,tools
+Task_419,"demanding examine the batch for flaws, needs a trained eye",shorthand,
+Task_420,Work order: convert the cell to variant B. task. via the planning app,formal,complexity;knowledge
+Task_421,switch the line to the new product via the planning app,incomplete,complexity
+Task_422,Work order: swap the press dies. task. Practiced drill. on the tablet terminal,formal,complexity
+Task_423,sort scrap from good parts average on the tablet terminal,incomplete,knowledge
+Task_424,straightforward audit the lathe settings,shorthand,knowledge;tools
+Task_425,build up the gear unit average,incomplete,knowledge
+Task_426,convert the cell to variant B regular via the planning app,incomplete,
+Task_427,Work order: sort scrap from good parts. Middling task. How we always do it. via the planning app,formal,
+Task_428,"bolt the panel onto the chassis, work instruction available on the tablet terminal",shorthand,complexity
+Task_429,audit the lathe settings straightforward,incomplete,tools
+Task_430,put together the motor casing light,incomplete,knowledge
+Task_431,bolt the panel onto the chassis demanding with spanners,incomplete,
+Task_432,"basic join the frame parts, needs a trained eye",shorthand,
+Task_433,Work order: examine the batch for flaws. Intricate task. Checklist on the station. via the planning app,formal,
+Task_434,swap the press dies basic,incomplete,
+Task_435,join the frame parts regular impact driver needed,incomplete,knowledge
+Task_436,bolt the panel onto the chassis,incomplete,complexity;knowledge
+Task_437,Work order: put together the motor casing. Basic task,formal,knowledge;tools
+Task_438,prepare the machine for the next run no-brainer on the tablet terminal,incomplete,
+Task_439,Work order: convert the cell to variant B. Intricate task. Same as yesterday,formal,tools
+Task_440,"light attach the cover plate, only the old hands know with spanners",shorthand,
+Task_441,"build up the gear unit, needs a trained eye",shorthand,complexity;tools
+Task_442,verify the surface finish basic,incomplete,
+Task_443,"bolt the panel onto the chassis, you sense it in your fingers impact driver needed",shorthand,complexity
+Task_444,Work order: bolt the panel onto the chassis. Challenging task,formal,knowledge;tools
+Task_445,Work order: build up the gear unit. Middling task. Habit of the team,formal,tools
+Task_446,measure the machined parts against limits on the tablet terminal,incomplete,complexity
+Task_447,join the frame parts typical impact driver needed,incomplete,
+Task_448,sort scrap from good parts demanding,incomplete,tools
+Task_449,Work order: join the frame parts. Awkward task. You sense it in your fingers,formal,
+Task_450,Work order: verify the surface finish. Regular task. How we always do it. via the planning app,formal,
+Task_451,bolt the panel onto the chassis middling impact driver needed,incomplete,
+Task_452,prepare the machine for the next run challenging via the planning app,incomplete,knowledge
+Task_453,verify the surface finish light on the tablet terminal,incomplete,
+Task_454,"middling measure the machined parts against limits, habit of the team",shorthand,tools
+Task_455,bolt the panel onto the chassis,incomplete,complexity
+Task_456,light build up the gear unit,shorthand,knowledge;tools
+Task_457,Work order: attach the cover plate. Regular task. Only the old hands know,formal,
+Task_458,Work order: sort scrap from good parts. task. Work instruction available. on the tablet terminal,formal,complexity
+Task_459,Work order: sort scrap from good parts. Intricate task. Practiced drill,formal,tools
+Task_460,"middling attach the cover plate, written steps provided with spanners",shorthand,
+Task_461,build up the gear unit,incomplete,complexity;knowledge;tools
+Task_462,prepare the machine for the next run straightforward,incomplete,tools
+Task_463,Work order: switch the line to the new product. Straightforward task. Habit of the team,formal,
+Task_464,verify the surface finish,incomplete,complexity
+Task_465,"no-brainer re-rig the station and verify the jigs, written steps provided with spanners",shorthand,
+Task_466,"challenging convert the cell to variant B, how we always do it with spanners",shorthand,
+Task_467,Work order: swap the press dies. task. impact driver needed,formal,complexity;knowledge
+Task_468,"demanding swap the press dies, work instruction available",shorthand,
+Task_469,put together the motor casing typical,incomplete,tools
+Task_470,examine the batch for flaws average via the planning app,incomplete,
+Task_471,measure the machined parts against limits awkward,incomplete,knowledge
+Task_472,"switch the line to the new product, follow the drawing",shorthand,complexity;tools
+Task_473,join the frame parts,incomplete,complexity;tools
+Task_474,sort scrap from good parts demanding,incomplete,tools
+Task_475,Work order: measure the machined parts against limits. task. You sense it in your fingers. via the planning app,formal,complexity
+Task_476,"middling put together the motor casing, same as yesterday impact driver needed",shorthand,
+Task_477,Work order: build up the gear unit. No-brainer task. Only the old hands know. impact driver needed,formal,
+Task_478,Work order: build up the gear unit. Typical task. Same as yesterday,formal,tools
+Task_479,"middling switch the line to the new product, go by the sound",shorthand,tools
+Task_480,"awkward join the frame parts, how we always do it",shorthand,
+Task_481,convert the cell to variant B basic,incomplete,knowledge;tools
+Task_482,Work order: build up the gear unit. Intricate task. Habit of the team. with spanners,formal,
+Task_483,Work order: sort scrap from good parts. No-brainer task. How we always do it. via the planning app,formal,
+Task_484,Work order: switch the line to the new product. Challenging task. via the planning app,formal,knowledge
+Task_485,Work order: build up the gear unit. Demanding task,formal,knowledge
+Task_486,Work order: swap the press dies. task. Checklist on the station. on the tablet terminal,formal,complexity
+Task_487,bolt the panel onto the chassis,incomplete,complexity;tools
+Task_488,"intricate convert the cell to variant B, how we always do it",shorthand,
+Task_489,"middling join the frame parts, only the old hands know impact driver needed",shorthand,
+Task_490,Work order: re-rig the station and verify the jigs. Intricate task,formal,knowledge;tools
+Task_491,"straightforward examine the batch for flaws, needs a trained eye on the tablet terminal",shorthand,
+Task_492,Work order: switch the line to the new product. Typical task. Only the old hands know. via the planning app,formal,
+Task_493,"bolt the panel onto the chassis, habit of the team with spanners",shorthand,complexity
+Task_494,"regular verify the surface finish, you sense it in your fingers",shorthand,
+Task_495,Work order: re-rig the station and verify the jigs. Regular task. Checklist on the station. with spanners,formal,
+Task_496,Work order: verify the surface finish. Awkward task. Written steps provided,formal,tools
+Task_497,measure the machined parts against limits basic via the planning app,incomplete,knowledge
+Task_498,Work order: build up the gear unit. Typical task. Habit of the team,formal,
+Task_499,"basic verify the surface finish, you sense it in your fingers on the tablet terminal",shorthand,
+Task_500,measure the machined parts against limits,incomplete,complexity;tools
+Task_501,Work order: prepare the machine for the next run. Awkward task. Checklist on the station. impact driver needed,formal,
+Task_502,join the frame parts impact driver needed,incomplete,complexity
+Task_503,Work order: prepare the machine for the next run. task. Needs a trained eye. impact driver needed,formal,complexity
+Task_504,prepare the machine for the next run regular,incomplete,knowledge;tools
+Task_505,build up the gear unit challenging,incomplete,
+Task_506,"regular switch the line to the new product, with spanners",shorthand,knowledge
+Task_507,attach the cover plate via the planning app,incomplete,complexity;knowledge
+Task_508,Work order: bolt the panel onto the chassis. Typical task. impact driver needed,formal,knowledge
+Task_509,Work order: swap the press dies. Regular task. How we always do it,formal,
+Task_510,"average switch the line to the new product, only the old hands know with spanners",shorthand,
+Task_511,switch the line to the new product awkward,incomplete,tools
+Task_512,"verify the surface finish, on the tablet terminal",shorthand,complexity;knowledge
+Task_513,measure the machined parts against limits,incomplete,complexity;knowledge;tools
+Task_514,Work order: switch the line to the new product. Typical task. How we always do it. on the tablet terminal,formal,
+Task_515,Work order: verify the surface finish. Light task. Go by the sound,formal,
+Task_516,prepare the machine for the next run basic,incomplete,tools
+Task_517,Work order: bolt the panel onto the chassis. task. Habit of the team. via the planning app,formal,complexity
+Task_518,average swap the press dies,shorthand,knowledge
+Task_519,Work order: audit the lathe settings. task. Practiced drill,formal,complexity
+Task_520,join the frame parts,incomplete,complexity;tools
+Task_521,Work order: join the frame parts. Light task. impact driver needed,formal,knowledge
+Task_522,"middling re-rig the station and verify the jigs, follow the drawing with spanners",shorthand,
+Task_523,Work order: swap the press dies. Awkward task. Written steps provided. via the planning app,formal,
+Task_524,"bolt the panel onto the chassis, you sense it in your fingers",shorthand,complexity
+Task_525,Work order: build up the gear unit. Typical task. Practiced drill. with spanners,formal,
+Task_526,"light switch the line to the new product, go by the sound via the planning app",shorthand,
+Task_527,examine the batch for flaws,incomplete,complexity;tools
+Task_528,Work order: re-rig the station and verify the jigs. Average task. Only the old hands know,formal,
+Task_529,"basic switch the line to the new product, same as yesterday",shorthand,
+Task_530,"middling bolt the panel onto the chassis, follow the drawing",shorthand,
+Task_531,"typical bolt the panel onto the chassis, needs a trained eye via the planning app",shorthand,
+Task_532,Work order: measure the machined parts against limits. Average task. Only the old hands know. via the planning app,formal,
+Task_533,convert the cell to variant B awkward on the tablet terminal,incomplete,knowledge
+Task_534,Work order: bolt the panel onto the chassis. Demanding task. Habit of the team,formal,
+Task_535,Work order: audit the lathe settings. Awkward task. via the planning app,formal,knowledge
+Task_536,Work order: attach the cover plate. task. Needs a trained eye,formal,complexity;tools
+Task_537,"demanding attach the cover plate, go by the sound with spanners",shorthand,
+Task_538,Work order: put together the motor casing. task. How we always do it,formal,complexity
+Task_539,Work order: switch the line to the new product. Intricate task. Follow the drawing. via the planning app,formal,
+Task_540,build up the gear unit,incomplete,complexity;knowledge
+Task_541,"regular examine the batch for flaws, work instruction available impact driver needed",shorthand,
+Task_542,Work order: join the frame parts. Awkward task. Practiced drill,formal,
+Task_543,put together the motor casing awkward impact driver needed,incomplete,knowledge
+Task_544,bolt the panel onto the chassis no-brainer,incomplete,knowledge
+Task_545,verify the surface finish,incomplete,complexity;knowledge;tools
+Task_546,"attach the cover plate, same as yesterday impact driver needed",shorthand,complexity
+Task_547,"average audit the lathe settings, practiced drill",shorthand,
+Task_548,audit the lathe settings on the tablet terminal,incomplete,complexity
+Task_549,bolt the panel onto the chassis average,incomplete,tools
+Task_550,"average prepare the machine for the next run, you sense it in your fingers",shorthand,tools
+Task_551,switch the line to the new product with spanners,incomplete,complexity;knowledge
+Task_552,swap the press dies light,incomplete,tools
+Task_553,"light re-rig the station and verify the jigs, work instruction available impact driver needed",shorthand,
+Task_554,prepare the machine for the next run,incomplete,complexity;tools
+Task_555,"intricate switch the line to the new product, go by the sound with spanners",shorthand,
+Task_556,bolt the panel onto the chassis intricate,incomplete,
+Task_557,re-rig the station and verify the jigs,incomplete,complexity;tools
+Task_558,attach the cover plate basic,incomplete,tools
+Task_559,build up the gear unit,incomplete,complexity;tools
+Task_560,put together the motor casing light via the planning app,incomplete,knowledge
+Task_561,switch the line to the new product,incomplete,complexity
+Task_562,join the frame parts middling impact driver needed,incomplete,
+Task_563,Work order: build up the gear unit. Regular task. Habit of the team,formal,
+Task_564,build up the gear unit,incomplete,complexity;knowledge;tools
+Task_565,"convert the cell to variant B, on the tablet terminal",shorthand,complexity;knowledge
+Task_566,"intricate convert the cell to variant B, only the old hands know via the planning app",shorthand,
+Task_567,no-brainer re-rig the station and verify the jigs,shorthand,knowledge
+Task_568,join the frame parts demanding with spanners,incomplete,
+Task_569,"no-brainer examine the batch for flaws, practiced drill via the planning app",shorthand,
+Task_570,switch the line to the new product intricate,incomplete,
+Task_571,re-rig the station and verify the jigs impact driver needed,incomplete,complexity;knowledge
+Task_572,average sort scrap from good parts,shorthand,knowledge
+Task_573,"intricate switch the line to the new product, practiced drill impact driver needed",shorthand,
+Task_574,Work order: verify the surface finish. Straightforward task. Needs a trained eye,formal,
+Task_575,"regular audit the lathe settings, work instruction available via the planning app",shorthand,
+Task_576,Work order: re-rig the station and verify the jigs. No-brainer task. You sense it in your fingers,formal,tools
+Task_577,"awkward put together the motor casing, with spanners",shorthand,knowledge
+Task_578,Work order: examine the batch for flaws. Average task. Practiced drill. via the planning app,formal,
+Task_579,average bolt the panel onto the chassis,shorthand,knowledge
+Task_580,"no-brainer build up the gear unit, impact driver needed",shorthand,knowledge
+Task_581,"prepare the machine for the next run, same as yesterday via the planning app",shorthand,complexity
+Task_582,prepare the machine for the next run with spanners,incomplete,complexity
+Task_583,"intricate verify the surface finish, same as yesterday via the planning app",shorthand,
+Task_584,"challenging join the frame parts, you sense it in your fingers via the planning app",shorthand,
+Task_585,Work order: attach the cover plate. No-brainer task. How we always do it. impact driver needed,formal,
+Task_586,measure the machined parts against limits challenging via the planning app,incomplete,knowledge
+Task_587,Work order: examine the batch for flaws. Awkward task. Written steps provided. via the planning app,formal,
+Task_588,build up the gear unit,incomplete,complexity;knowledge;tools
+Task_589,put together the motor casing impact driver needed,incomplete,complexity
+Task_590,"regular join the frame parts, go by the sound impact driver needed",shorthand,
+Task_591,Work order: bolt the panel onto the chassis. Regular task,formal,knowledge
+Task_592,measure the machined parts against limits challenging via the planning app,incomplete,knowledge
+Task_593,"basic re-rig the station and verify the jigs, practiced drill",shorthand,tools
+Task_594,Work order: audit the lathe settings. Intricate task. Written steps provided. on the tablet terminal,formal,
+Task_595,"no-brainer examine the batch for flaws, habit of the team on the tablet terminal",shorthand,
+Task_596,"light re-rig the station and verify the jigs, practiced drill",shorthand,tools
+Task_597,Work order: join the frame parts. Awkward task. How we always do it. impact driver needed,formal,
+Task_598,"challenging join the frame parts, habit of the team",shorthand,tools
+Task_599,attach the cover plate,incomplete,complexity;tools
+Task_600,Work order: build up the gear unit. task. Practiced drill,formal,complexity
+Task_601,Work order: attach the cover plate. Light task,formal,knowledge;tools
+Task_602,convert the cell to variant B demanding,incomplete,tools
+Task_603,convert the cell to variant B straightforward impact driver needed,incomplete,knowledge
+Task_604,"basic switch the line to the new product, only the old hands know on the tablet terminal",shorthand,
+Task_605,Work order: examine the batch for flaws. Average task. Same as yesterday,formal,
+Task_606,Work order: examine the batch for flaws. task. Practiced drill. on the tablet terminal,formal,complexity
+Task_607,Work order: audit the lathe settings. Middling task. Written steps provided. on the tablet terminal,formal,
+Task_608,Work order: switch the line to the new product. Demanding task. via the planning app,formal,knowledge
+Task_609,Work order: examine the batch for flaws. Regular task,formal,knowledge;tools
+Task_610,Work order: attach the cover plate. Basic task. Practiced drill. with spanners,formal,
+Task_611,swap the press dies,incomplete,complexity;tools
+Task_612,sort scrap from good parts challenging via the planning app,incomplete,knowledge
+Task_613,regular put together the motor casing,shorthand,knowledge;tools
+Task_614,straightforward bolt the panel onto the chassis,shorthand,knowledge;tools
+Task_615,convert the cell to variant B,incomplete,complexity
+Task_616,"regular swap the press dies, needs a trained eye",shorthand,
+Task_617,put together the motor casing demanding with spanners,incomplete,
+Task_618,verify the surface finish awkward,incomplete,tools
+Task_619,measure the machined parts against limits via the planning app,incomplete,complexity
+Task_620,"intricate put together the motor casing, go by the sound",shorthand,tools
+Task_621,attach the cover plate impact driver needed,incomplete,complexity
+Task_622,verify the surface finish via the planning app,incomplete,complexity
+Task_623,Work order: swap the press dies. Intricate task. You sense it in your fingers. with spanners,formal,
+Task_624,Work order: measure the machined parts against limits. Light task. Work instruction available,formal,
+Task_625,"typical put together the motor casing, how we always do it impact driver needed",shorthand,
+Task_626,"verify the surface finish, how we always do it",shorthand,complexity
+Task_627,Work order: verify the surface finish. Basic task. Same as yesterday. on the tablet terminal,formal,
+Task_628,sort scrap from good parts intricate via the planning app,incomplete,knowledge
+Task_629,"no-brainer audit the lathe settings, on the tablet terminal",shorthand,knowledge
+Task_630,convert the cell to variant B awkward,incomplete,
+Task_631,Work order: examine the batch for flaws. Straightforward task. Habit of the team. on the tablet terminal,formal,
+Task_632,Work order: switch the line to the new product. Typical task,formal,knowledge
+Task_633,join the frame parts average,incomplete,tools
+Task_634,Work order: switch the line to the new product. Regular task. on the tablet terminal,formal,knowledge
+Task_635,Work order: measure the machined parts against limits. No-brainer task,formal,knowledge;tools
+Task_636,Work order: sort scrap from good parts. Middling task. Same as yesterday. via the planning app,formal,
+Task_637,"regular sort scrap from good parts, same as yesterday",shorthand,
+Task_638,Work order: put together the motor casing. task. Same as yesterday,formal,complexity
+Task_639,verify the surface finish basic,incomplete,knowledge;tools
+Task_640,prepare the machine for the next run,incomplete,complexity;knowledge;tools
+Task_641,attach the cover plate impact driver needed,incomplete,complexity
+Task_642,bolt the panel onto the chassis,incomplete,complexity;tools
+Task_643,sort scrap from good parts,incomplete,complexity;knowledge;tools
+Task_644,Work order: prepare the machine for the next run. task. You sense it in your fingers. via the planning app,formal,complexity
+Task_645,Work order: put together the motor casing. task. Habit of the team,formal,complexity;tools
+Task_646,join the frame parts middling,incomplete,knowledge
+Task_647,switch the line to the new product,incomplete,complexity
+Task_648,Work order: sort scrap from good parts. task. Practiced drill. via the planning app,formal,complexity
+Task_649,"average put together the motor casing, with spanners",shorthand,knowledge
+Task_650,prepare the machine for the next run via the planning app,incomplete,complexity;knowledge
+Task_651,Work order: convert the cell to variant B. Light task. Only the old hands know. with spanners,formal,
+Task_652,measure the machined parts against limits,incomplete,complexity;knowledge;tools
+Task_653,build up the gear unit impact driver needed,incomplete,complexity;knowledge
+Task_654,prepare the machine for the next run light impact driver needed,incomplete,
+Task_655,"awkward switch the line to the new product, needs a trained eye impact driver needed",shorthand,
+Task_656,bolt the panel onto the chassis basic with spanners,incomplete,
+Task_657,"intricate join the frame parts, only the old hands know",shorthand,tools
+Task_658,"light put together the motor casing, habit of the team impact driver needed",shorthand,
+Task_659,"light put together the motor casing, only the old hands know with spanners",shorthand,
+Task_660,"middling build up the gear unit, checklist on the station with spanners",shorthand,
+Task_661,convert the cell to variant B middling with spanners,incomplete,
+Task_662,"straightforward re-rig the station and verify the jigs, work instruction available",shorthand,tools
+Task_663,Work order: prepare the machine for the next run. Straightforward task. Checklist on the station. impact driver needed,formal,
+Task_664,"middling put together the motor casing, follow the drawing with spanners",shorthand,
+Task_665,build up the gear unit,incomplete,complexity;knowledge
+Task_666,attach the cover plate light with spanners,incomplete,knowledge
+Task_667,middling convert the cell to variant B,shorthand,knowledge
+Task_668,"light sort scrap from good parts, written steps provided",shorthand,
+Task_669,bolt the panel onto the chassis average,incomplete,tools
+Task_670,put together the motor casing no-brainer with spanners,incomplete,knowledge
+Task_671,"average put together the motor casing, checklist on the station",shorthand,
+Task_672,"straightforward attach the cover plate, needs a trained eye with spanners",shorthand,
+Task_673,measure the machined parts against limits basic,incomplete,knowledge;tools
+Task_674,sort scrap from good parts basic,incomplete,tools
+Task_675,Work order: swap the press dies. Typical task. Same as yesterday,formal,
+Task_676,"prepare the machine for the next run, checklist on the station on the tablet terminal",shorthand,complexity
+Task_677,Work order: audit the lathe settings. Light task. on the tablet terminal,formal,knowledge
+Task_678,examine the batch for flaws via the planning app,incomplete,complexity;knowledge
+Task_679,verify the surface finish regular,incomplete,tools
+Task_680,Work order: convert the cell to variant B. Intricate task. Go by the sound. impact driver needed,formal,
+Task_681,Work order: put together the motor casing. task. impact driver needed,formal,complexity;knowledge
+Task_682,verify the surface finish on the tablet terminal,incomplete,complexity;knowledge
+Task_683,"straightforward attach the cover plate, impact driver needed",shorthand,knowledge
+Task_684,"average attach the cover plate, with spanners",shorthand,knowledge
+Task_685,join the frame parts,incomplete,complexity
+Task_686,no-brainer bolt the panel onto the chassis,shorthand,knowledge
+Task_687,build up the gear unit basic with spanners,incomplete,knowledge
+Task_688,"no-brainer verify the surface finish, work instruction available",shorthand,
+Task_689,switch the line to the new product,incomplete,complexity;tools
+Task_690,"average sort scrap from good parts, follow the drawing via the planning app",shorthand,
+Task_691,"challenging sort scrap from good parts, on the tablet terminal",shorthand,knowledge
+Task_692,Work order: measure the machined parts against limits. Light task. Work instruction available. on the tablet terminal,formal,
+Task_693,"light put together the motor casing, you sense it in your fingers",shorthand,
+Task_694,Work order: measure the machined parts against limits. Basic task. Work instruction available. via the planning app,formal,
+Task_695,Work order: attach the cover plate. Straightforward task. Same as yesterday,formal,tools
+Task_696,verify the surface finish middling,incomplete,tools
+Task_697,convert the cell to variant B regular with spanners,incomplete,
+Task_698,Work order: build up the gear unit. Awkward task. You sense it in your fingers. with spanners,formal,
+Task_699,Work order: bolt the panel onto the chassis. Basic task. Habit of the team. impact driver needed,formal,
+Task_700,Work order: examine the batch for flaws. task. Practiced drill. via the planning app,formal,complexity
+Task_701,"basic join the frame parts, practiced drill",shorthand,
+Task_702,Work order: prepare the machine for the next run. Middling task. Same as yesterday,formal,
+Task_703,"typical measure the machined parts against limits, checklist on the station via the planning app",shorthand,
+Task_704,join the frame parts,incomplete,complexity;knowledge;tools
+Task_705,bolt the panel onto the chassis light,incomplete,knowledge;tools
+Task_706,put together the motor casing basic with spanners,incomplete,
+Task_707,audit the lathe settings challenging impact driver needed,incomplete,
+Task_708,Work order: attach the cover plate. task. How we always do it. with spanners,formal,complexity
+Task_709,Work order: prepare the machine for the next run. Demanding task. Habit of the team. on the tablet terminal,formal,
+Task_710,"basic join the frame parts, practiced drill",shorthand,
+Task_711,Work order: switch the line to the new product. Demanding task. Practiced drill,formal,tools
+Task_712,Work order: attach the cover plate. Challenging task. Same as yesterday. impact driver needed,formal,
+Task_713,"switch the line to the new product, only the old hands know on the tablet terminal",shorthand,complexity
+Task_714,attach the cover plate intricate impact driver needed,incomplete,knowledge
+Task_715,join the frame parts impact driver needed,incomplete,complexity
+Task_716,Work order: bolt the panel onto the chassis. Typical task. Needs a trained eye,formal,tools
+Task_717,"straightforward re-rig the station and verify the jigs, only the old hands know",shorthand,
+Task_718,Work order: re-rig the station and verify the jigs. Challenging task. impact driver needed,formal,knowledge
+Task_719,middling build up the gear unit,shorthand,knowledge;tools
+Task_720,swap the press dies with spanners,incomplete,complexity
+Task_721,middling build up the gear unit,shorthand,knowledge
+Task_722,measure the machined parts against limits challenging via the planning app,incomplete,knowledge
+Task_723,audit the lathe settings light on the tablet terminal,incomplete,
+Task_724,audit the lathe settings challenging,incomplete,
+Task_725,Work order: switch the line to the new product. Light task. Go by the sound,formal,
+Task_726,"demanding audit the lathe settings, work instruction available",shorthand,
+Task_727,Work order: re-rig the station and verify the jigs. Light task. Go by the sound. impact driver needed,formal,
+Task_728,sort scrap from good parts challenging,incomplete,
+Task_729,"awkward swap the press dies, on the tablet terminal",shorthand,knowledge
+Task_730,verify the surface finish intricate,incomplete,tools
+Task_731,Work order: verify the surface finish. Light task. Checklist on the station. on the tablet terminal,formal,
+Task_732,put together the motor casing intricate,incomplete,knowledge;tools
+Task_733,Work order: convert the cell to variant B. Straightforward task. with spanners,formal,knowledge
+Task_734,Work order: verify the surface finish. Challenging task. Go by the sound. on the tablet terminal,formal,
+Task_735,"join the frame parts, same as yesterday",shorthand,complexity;tools
+Task_736,Work order: re-rig the station and verify the jigs. task. Work instruction available. on the tablet terminal,formal,complexity
+Task_737,examine the batch for flaws demanding,incomplete,knowledge;tools
+Task_738,Work order: convert the cell to variant B. Average task. Written steps provided,formal,tools
+Task_739,Work order: verify the surface finish. Basic task. Checklist on the station. on the tablet terminal,formal,
+Task_740,Work order: join the frame parts. Basic task. Go by the sound,formal,tools
+Task_741,prepare the machine for the next run challenging,incomplete,
+Task_742,regular put together the motor casing,shorthand,knowledge
+Task_743,examine the batch for flaws straightforward,incomplete,tools
+Task_744,"intricate sort scrap from good parts, same as yesterday via the planning app",shorthand,
+Task_745,"no-brainer verify the surface finish, you sense it in your fingers",shorthand,tools
+Task_746,"awkward bolt the panel onto the chassis, checklist on the station with spanners",shorthand,
+Task_747,Work order: bolt the panel onto the chassis. Light task. Go by the sound. impact driver needed,formal,
+Task_748,Work order: bolt the panel onto the chassis. Intricate task. Needs a trained eye,formal,tools
+Task_749,Work order: examine the batch for flaws. Awkward task. Only the old hands know,formal,tools
+Task_750,measure the machined parts against limits via the planning app,incomplete,complexity
+Task_751,"middling audit the lathe settings, checklist on the station via the planning app",shorthand,
+Task_752,bolt the panel onto the chassis no-brainer,incomplete,knowledge;tools
+Task_753,bolt the panel onto the chassis intricate on the tablet terminal,incomplete,
+Task_754,prepare the machine for the next run basic via the planning app,incomplete,knowledge
+Task_755,Work order: re-rig the station and verify the jigs. task. How we always do it,formal,complexity
+Task_756,"switch the line to the new product, impact driver needed",shorthand,complexity;knowledge
+Task_757,demanding join the frame parts,shorthand,knowledge
+Task_758,"straightforward join the frame parts, go by the sound with spanners",shorthand,
+Task_759,Work order: re-rig the station and verify the jigs. Basic task. impact driver needed,formal,knowledge
+Task_760,Work order: join the frame parts. Light task. You sense it in your fingers. with spanners,formal,
+Task_761,"no-brainer verify the surface finish, you sense it in your fingers",shorthand,
+Task_762,sort scrap from good parts middling,incomplete,
+Task_763,Work order: prepare the machine for the next run. Basic task. Only the old hands know,formal,tools
+Task_764,prepare the machine for the next run demanding,incomplete,knowledge
+Task_765,bolt the panel onto the chassis typical with spanners,incomplete,
+Task_766,put together the motor casing challenging,incomplete,tools
+Task_767,"demanding join the frame parts, impact driver needed",shorthand,knowledge
+Task_768,prepare the machine for the next run light,incomplete,tools
+Task_769,Work order: verify the surface finish. Challenging task. How we always do it. on the tablet terminal,formal,
+Task_770,Work order: convert the cell to variant B. Light task. Written steps provided. on the tablet terminal,formal,
+Task_771,"typical examine the batch for flaws, work instruction available",shorthand,tools
+Task_772,Work order: sort scrap from good parts. Typical task. Follow the drawing. via the planning app,formal,
+Task_773,Work order: switch the line to the new product. Basic task,formal,knowledge;tools
+Task_774,sort scrap from good parts on the tablet terminal,incomplete,complexity
+Task_775,prepare the machine for the next run demanding via the planning app,incomplete,
+Task_776,Work order: build up the gear unit. No-brainer task. Habit of the team,formal,tools
+Task_777,"intricate bolt the panel onto the chassis, only the old hands know on the tablet terminal",shorthand,
+Task_778,Work order: examine the batch for flaws. Middling task. Habit of the team. impact driver needed,formal,
+Task_779,build up the gear unit middling impact driver needed,incomplete,
+Task_780,Work order: swap the press dies. Average task. Only the old hands know,formal,
+Task_781,"awkward swap the press dies, same as yesterday",shorthand,
+Task_782,audit the lathe settings,incomplete,complexity;knowledge;tools
+Task_783,Work order: examine the batch for flaws. Straightforward task. Go by the sound,formal,tools
+Task_784,switch the line to the new product on the tablet terminal,incomplete,complexity;knowledge
+Task_785,sort scrap from good parts on the tablet terminal,incomplete,complexity
+Task_786,Work order: re-rig the station and verify the jigs. task. Same as yesterday,formal,complexity
+Task_787,attach the cover plate demanding via the planning app,incomplete,knowledge
+Task_788,put together the motor casing challenging with spanners,incomplete,
+Task_789,Work order: build up the gear unit. Average task. You sense it in your fingers. with spanners,formal,
+Task_790,Work order: prepare the machine for the next run. Average task. via the planning app,formal,knowledge
+Task_791,convert the cell to variant B,incomplete,complexity;knowledge;tools
+Task_792,Work order: measure the machined parts against limits. Straightforward task. Work instruction available,formal,tools
+Task_793,"awkward swap the press dies, only the old hands know via the planning app",shorthand,
+Task_794,"awkward build up the gear unit, you sense it in your fingers with spanners",shorthand,
+Task_795,demanding build up the gear unit,shorthand,knowledge
+Task_796,"bolt the panel onto the chassis, go by the sound",shorthand,complexity;tools
+Task_797,switch the line to the new product demanding,incomplete,knowledge
+Task_798,"regular attach the cover plate, habit of the team impact driver needed",shorthand,
+Task_799,Work order: put together the motor casing. Light task. Only the old hands know,formal,tools
+Task_800,Work order: verify the surface finish. Demanding task,formal,knowledge
+Task_801,convert the cell to variant B intricate impact driver needed,incomplete,
+Task_802,"typical bolt the panel onto the chassis, how we always do it",shorthand,tools
+Task_803,attach the cover plate average,incomplete,knowledge;tools
+Task_804,"basic switch the line to the new product, practiced drill on the tablet terminal",shorthand,
+Task_805,audit the lathe settings no-brainer,incomplete,tools
+Task_806,Work order: build up the gear unit. Demanding task. Only the old hands know,formal,tools
+Task_807,audit the lathe settings,incomplete,complexity;tools
+Task_808,"middling put together the motor casing, needs a trained eye",shorthand,
+Task_809,"convert the cell to variant B, written steps provided impact driver needed",shorthand,complexity
+Task_810,bolt the panel onto the chassis,incomplete,complexity;tools
+Task_811,Work order: bolt the panel onto the chassis. Typical task. You sense it in your fingers,formal,tools
+Task_812,verify the surface finish,shorthand,complexity;knowledge
+Task_813,"intricate put together the motor casing, how we always do it",shorthand,
+Task_814,"challenging verify the surface finish, needs a trained eye via the planning app",shorthand,
+Task_815,sort scrap from good parts average via the planning app,incomplete,knowledge
+Task_816,Work order: verify the surface finish. Challenging task. via the planning app,formal,knowledge
+Task_817,audit the lathe settings challenging,incomplete,tools
+Task_818,re-rig the station and verify the jigs regular with spanners,incomplete,
+Task_819,swap the press dies,incomplete,complexity;knowledge;tools
+Task_820,no-brainer verify the surface finish,shorthand,knowledge;tools
+Task_821,"challenging swap the press dies, needs a trained eye",shorthand,tools
+Task_822,"average convert the cell to variant B, habit of the team",shorthand,
+Task_823,"intricate sort scrap from good parts, go by the sound",shorthand,
+Task_824,"no-brainer switch the line to the new product, same as yesterday",shorthand,
+Task_825,examine the batch for flaws demanding,incomplete,knowledge;tools
+Task_826,"awkward switch the line to the new product, habit of the team impact driver needed",shorthand,
+Task_827,build up the gear unit regular,incomplete,tools
+Task_828,Work order: attach the cover plate. Demanding task. Work instruction available. impact driver needed,formal,
+Task_829,"light examine the batch for flaws, written steps provided on the tablet terminal",shorthand,
+Task_830,Work order: re-rig the station and verify the jigs. Straightforward task. Practiced drill,formal,
+Task_831,audit the lathe settings straightforward impact driver needed,incomplete,
+Task_832,"verify the surface finish, same as yesterday",shorthand,complexity
+Task_833,"average attach the cover plate, you sense it in your fingers with spanners",shorthand,
+Task_834,Work order: build up the gear unit. Regular task. Go by the sound. impact driver needed,formal,
+Task_835,put together the motor casing light,incomplete,tools
+Task_836,Work order: verify the surface finish. Regular task. Follow the drawing,formal,tools
+Task_837,Work order: measure the machined parts against limits. Basic task. Habit of the team,formal,
+Task_838,attach the cover plate demanding with spanners,incomplete,
+Task_839,"middling bolt the panel onto the chassis, follow the drawing impact driver needed",shorthand,
+Task_840,"average audit the lathe settings, written steps provided via the planning app",shorthand,
+Task_841,"average examine the batch for flaws, follow the drawing",shorthand,
+Task_842,basic join the frame parts,shorthand,knowledge
+Task_843,"regular attach the cover plate, you sense it in your fingers impact driver needed",shorthand,
+Task_844,switch the line to the new product,incomplete,complexity
+Task_845,sort scrap from good parts,incomplete,complexity;knowledge;tools
+Task_846,Work order: swap the press dies. Straightforward task. Needs a trained eye. impact driver needed,formal,
+Task_847,Work order: build up the gear unit. Awkward task,formal,knowledge
+Task_848,build up the gear unit middling,incomplete,
+Task_849,verify the surface finish basic,incomplete,knowledge
+Task_850,Work order: verify the surface finish. Demanding task. How we always do it,formal,tools
+Task_851,attach the cover plate,incomplete,complexity;tools
+Task_852,Work order: verify the surface finish. Awkward task. Work instruction available,formal,
+Task_853,measure the machined parts against limits typical on the tablet terminal,incomplete,
+Task_854,"awkward attach the cover plate, with spanners",shorthand,knowledge
+Task_855,"build up the gear unit, how we always do it",shorthand,complexity;tools
+Task_856,sort scrap from good parts straightforward,incomplete,knowledge;tools
+Task_857,attach the cover plate,incomplete,complexity;tools
+Task_858,Work order: convert the cell to variant B. Challenging task. Needs a trained eye,formal,
+Task_859,"light put together the motor casing, habit of the team",shorthand,tools
+Task_860,Work order: attach the cover plate. task. Needs a trained eye. impact driver needed,formal,complexity
+Task_861,Work order: convert the cell to variant B. Regular task. with spanners,formal,knowledge
+Task_862,swap the press dies intricate on the tablet terminal,incomplete,
+Task_863,examine the batch for flaws intricate,incomplete,tools
+Task_864,attach the cover plate straightforward,incomplete,tools
+Task_865,Work order: bolt the panel onto the chassis. Regular task. Needs a trained eye,formal,tools
+Task_866,"straightforward audit the lathe settings, checklist on the station",shorthand,
+Task_867,"measure the machined parts against limits, written steps provided via the planning app",shorthand,complexity
+Task_868,"switch the line to the new product, you sense it in your fingers",shorthand,complexity;tools
+Task_869,put together the motor casing no-brainer,incomplete,knowledge;tools
+Task_870,switch the line to the new product,incomplete,complexity;knowledge;tools
+Task_871,build up the gear unit awkward,incomplete,knowledge;tools
+Task_872,"middling switch the line to the new product, how we always do it impact driver needed",shorthand,
+Task_873,Work order: audit the lathe settings. Awkward task. Practiced drill. via the planning app,formal,
+Task_874,Work order: attach the cover plate. Basic task,formal,knowledge;tools
+Task_875,Work order: audit the lathe settings. Challenging task. on the tablet terminal,formal,knowledge
+Task_876,build up the gear unit intricate,incomplete,tools
+Task_877,swap the press dies regular via the planning app,incomplete,knowledge
+Task_878,Work order: verify the surface finish. Typical task. Same as yesterday. on the tablet terminal,formal,
+Task_879,put together the motor casing typical impact driver needed,incomplete,knowledge
+Task_880,sort scrap from good parts challenging,incomplete,tools
+Task_881,"sort scrap from good parts, practiced drill",shorthand,complexity
+Task_882,Work order: re-rig the station and verify the jigs. task. Follow the drawing,formal,complexity
+Task_883,put together the motor casing no-brainer,incomplete,knowledge;tools
+Task_884,Work order: swap the press dies. Awkward task. How we always do it,formal,
+Task_885,"typical put together the motor casing, you sense it in your fingers impact driver needed",shorthand,
+Task_886,examine the batch for flaws on the tablet terminal,incomplete,complexity
+Task_887,"middling put together the motor casing, with spanners",shorthand,knowledge
+Task_888,Work order: bolt the panel onto the chassis. task. Needs a trained eye,formal,complexity;tools
+Task_889,"no-brainer audit the lathe settings, via the planning app",shorthand,knowledge
+Task_890,verify the surface finish intricate,incomplete,tools
+Task_891,Work order: verify the surface finish. Middling task. Written steps provided,formal,tools
+Task_892,re-rig the station and verify the jigs light,incomplete,knowledge;tools
+Task_893,examine the batch for flaws intricate,incomplete,knowledge;tools
+Task_894,Work order: put together the motor casing. Middling task. Same as yesterday. impact driver needed,formal,
+Task_895,sort scrap from good parts via the planning app,incomplete,complexity
+Task_896,Work order: bolt the panel onto the chassis. Regular task. Go by the sound,formal,tools
+Task_897,build up the gear unit,shorthand,complexity;knowledge
+Task_898,switch the line to the new product,incomplete,complexity;tools
+Task_899,bolt the panel onto the chassis basic with spanners,incomplete,
+Task_900,"light prepare the machine for the next run, written steps provided",shorthand,
+Task_901,"no-brainer measure the machined parts against limits, written steps provided",shorthand,
+Task_902,swap the press dies straightforward,incomplete,tools
+Task_903,"regular join the frame parts, you sense it in your fingers impact driver needed",shorthand,
+Task_904,Work order: swap the press dies. Basic task. Only the old hands know,formal,tools
+Task_905,join the frame parts,incomplete,complexity
+Task_906,convert the cell to variant B no-brainer,incomplete,tools
+Task_907,Work order: examine the batch for flaws. Average task. Go by the sound,formal,tools
+Task_908,"bolt the panel onto the chassis, how we always do it impact driver needed",shorthand,complexity
+Task_909,re-rig the station and verify the jigs,incomplete,complexity;tools
+Task_910,"challenging verify the surface finish, go by the sound impact driver needed",shorthand,
+Task_911,convert the cell to variant B straightforward,incomplete,
+Task_912,"middling examine the batch for flaws, work instruction available",shorthand,
+Task_913,verify the surface finish middling,incomplete,knowledge
+Task_914,"verify the surface finish, habit of the team",shorthand,complexity
+Task_915,Work order: switch the line to the new product. Regular task. Follow the drawing. impact driver needed,formal,
+Task_916,convert the cell to variant B on the tablet terminal,incomplete,complexity
+Task_917,Work order: swap the press dies. task. You sense it in your fingers. via the planning app,formal,complexity
+Task_918,"light examine the batch for flaws, needs a trained eye via the planning app",shorthand,
+Task_919,sort scrap from good parts,incomplete,complexity
+Task_920,"basic put together the motor casing, written steps provided impact driver needed",shorthand,
+Task_921,switch the line to the new product light via the planning app,incomplete,
+Task_922,prepare the machine for the next run,incomplete,complexity;tools
+Task_923,Work order: prepare the machine for the next run. Awkward task. Only the old hands know. via the planning app,formal,
+Task_924,prepare the machine for the next run basic with spanners,incomplete,knowledge
+Task_925,"demanding convert the cell to variant B, you sense it in your fingers on the tablet terminal",shorthand,
+Task_926,Work order: prepare the machine for the next run. Challenging task. on the tablet terminal,formal,knowledge
+Task_927,re-rig the station and verify the jigs basic,incomplete,
+Task_928,join the frame parts challenging,incomplete,tools
+Task_929,Work order: audit the lathe settings. No-brainer task. Only the old hands know. with spanners,formal,
+Task_930,"basic examine the batch for flaws, habit of the team",shorthand,
+Task_931,"no-brainer examine the batch for flaws, habit of the team via the planning app",shorthand,
+Task_932,Work order: sort scrap from good parts. Challenging task. on the tablet terminal,formal,knowledge
+Task_933,"no-brainer build up the gear unit, you sense it in your fingers",shorthand,
+Task_934,"regular verify the surface finish, work instruction available on the tablet terminal",shorthand,
+Task_935,"average examine the batch for flaws, how we always do it impact driver needed",shorthand,
+Task_936,re-rig the station and verify the jigs average,incomplete,tools
+Task_937,examine the batch for flaws intricate on the tablet terminal,incomplete,
+Task_938,re-rig the station and verify the jigs intricate via the planning app,incomplete,
+Task_939,convert the cell to variant B demanding with spanners,incomplete,
+Task_940,"examine the batch for flaws, via the planning app",shorthand,complexity;knowledge
+Task_941,average examine the batch for flaws,shorthand,knowledge;tools
+Task_942,swap the press dies,incomplete,complexity;tools
+Task_943,"challenging audit the lathe settings, checklist on the station",shorthand,tools
+Task_944,"average re-rig the station and verify the jigs, needs a trained eye impact driver needed",shorthand,
+Task_945,"attach the cover plate, only the old hands know impact driver needed",shorthand,complexity
+Task_946,"regular attach the cover plate, checklist on the station",shorthand,
+Task_947,verify the surface finish via the planning app,incomplete,complexity;knowledge
+Task_948,"basic re-rig the station and verify the jigs, only the old hands know on the tablet terminal",shorthand,
+Task_949,Work order: join the frame parts. Challenging task. Checklist on the station. with spanners,formal,
+Task_950,swap the press dies,incomplete,complexity;tools
+Task_951,Work order: convert the cell to variant B. task. with spanners,formal,complexity;knowledge
+Task_952,convert the cell to variant B demanding on the tablet terminal,incomplete,
+Task_953,convert the cell to variant B,shorthand,complexity;knowledge
+Task_954,measure the machined parts against limits intricate on the tablet terminal,incomplete,knowledge
+Task_955,"no-brainer convert the cell to variant B, you sense it in your fingers impact driver needed",shorthand,
+Task_956,convert the cell to variant B on the tablet terminal,incomplete,complexity;knowledge
+Task_957,prepare the machine for the next run regular,incomplete,tools
+Task_958,audit the lathe settings,incomplete,complexity;tools
+Task_959,examine the batch for flaws challenging on the tablet terminal,incomplete,knowledge
+Task_960,"awkward verify the surface finish, same as yesterday via the planning app",shorthand,
+Task_961,join the frame parts middling,incomplete,knowledge
+Task_962,"intricate examine the batch for flaws, you sense it in your fingers",shorthand,tools
+Task_963,convert the cell to variant B,incomplete,complexity
+Task_964,"no-brainer measure the machined parts against limits, habit of the team",shorthand,
+Task_965,prepare the machine for the next run middling via the planning app,incomplete,knowledge
+Task_966,Work order: put together the motor casing. Challenging task. Needs a trained eye. impact driver needed,formal,
+Task_967,audit the lathe settings demanding,incomplete,knowledge
+Task_968,Work order: measure the machined parts against limits. Typical task. Only the old hands know,formal,
+Task_969,sort scrap from good parts no-brainer via the planning app,incomplete,
+Task_970,prepare the machine for the next run middling,incomplete,tools
+Task_971,"middling convert the cell to variant B, practiced drill impact driver needed",shorthand,
+Task_972,"straightforward re-rig the station and verify the jigs, only the old hands know with spanners",shorthand,
+Task_973,put together the motor casing with spanners,incomplete,complexity
+Task_974,"light convert the cell to variant B, same as yesterday via the planning app",shorthand,
+Task_975,"demanding build up the gear unit, only the old hands know",shorthand,
+Task_976,switch the line to the new product light with spanners,incomplete,
+Task_977,audit the lathe settings basic,incomplete,knowledge
+Task_978,Work order: put together the motor casing. Challenging task. Follow the drawing. impact driver needed,formal,
+Task_979,"challenging attach the cover plate, written steps provided",shorthand,
+Task_980,re-rig the station and verify the jigs awkward with spanners,incomplete,
+Task_981,join the frame parts no-brainer impact driver needed,incomplete,knowledge
+Task_982,audit the lathe settings intricate,incomplete,
+Task_983,"no-brainer swap the press dies, needs a trained eye with spanners",shorthand,
+Task_984,bolt the panel onto the chassis demanding with spanners,incomplete,
+Task_985,"basic re-rig the station and verify the jigs, work instruction available with spanners",shorthand,
+Task_986,swap the press dies demanding,incomplete,
+Task_987,Work order: examine the batch for flaws. No-brainer task. on the tablet terminal,formal,knowledge
+Task_988,Work order: examine the batch for flaws. task. Checklist on the station,formal,complexity;tools
+Task_989,"join the frame parts, only the old hands know",shorthand,complexity;tools
+Task_990,Work order: measure the machined parts against limits. Basic task,formal,knowledge
+Task_991,examine the batch for flaws no-brainer impact driver needed,incomplete,
+Task_992,swap the press dies awkward via the planning app,incomplete,knowledge
+Task_993,Work order: bolt the panel onto the chassis. Challenging task. impact driver needed,formal,knowledge
+Task_994,verify the surface finish typical,incomplete,tools
+Task_995,"average sort scrap from good parts, written steps provided via the planning app",shorthand,
+Task_996,"verify the surface finish, written steps provided via the planning app",shorthand,complexity
+Task_997,"average convert the cell to variant B, practiced drill on the tablet terminal",shorthand,
+Task_998,Work order: switch the line to the new product. Awkward task. You sense it in your fingers. with spanners,formal,
+Task_999,"challenging sort scrap from good parts, same as yesterday via the planning app",shorthand,
+Task_1000,convert the cell to variant B basic impact driver needed,incomplete,knowledge
+Task_1001,Work order: build up the gear unit. Average task. Habit of the team,formal,tools
+Task_1002,bolt the panel onto the chassis regular via the planning app,incomplete,
+Task_1003,join the frame parts,incomplete,complexity
+Task_1004,Work order: switch the line to the new product. Straightforward task. Work instruction available. on the tablet terminal,formal,
+Task_1005,"awkward switch the line to the new product, habit of the team",shorthand,
+Task_1006,"awkward switch the line to the new product, via the planning app",shorthand,knowledge
+Task_1007,verify the surface finish challenging on the tablet terminal,incomplete,knowledge
+Task_1008,"middling examine the batch for flaws, habit of the team",shorthand,tools
+Task_1009,"middling put together the motor casing, only the old hands know impact driver needed",shorthand,
+Task_1010,"demanding switch the line to the new product, you sense it in your fingers",shorthand,
+Task_1011,Work order: put together the motor casing. Intricate task. Go by the sound. impact driver needed,formal,
+Task_1012,audit the lathe settings via the planning app,incomplete,complexity;knowledge
+Task_1013,Work order: build up the gear unit. task. Needs a trained eye,formal,complexity
+Task_1014,"no-brainer audit the lathe settings, same as yesterday on the tablet terminal",shorthand,
+Task_1015,"regular put together the motor casing, go by the sound",shorthand,
+Task_1016,Work order: audit the lathe settings. No-brainer task. Follow the drawing. via the planning app,formal,
+Task_1017,challenging bolt the panel onto the chassis,shorthand,knowledge;tools
+Task_1018,Work order: re-rig the station and verify the jigs. task. Follow the drawing,formal,complexity;tools
+Task_1019,build up the gear unit typical with spanners,incomplete,
+Task_1020,middling join the frame parts,shorthand,knowledge
+Task_1021,awkward convert the cell to variant B,shorthand,knowledge
+Task_1022,Work order: convert the cell to variant B. Typical task. Same as yesterday,formal,
+Task_1023,Work order: convert the cell to variant B. Typical task. Follow the drawing,formal,tools
+Task_1024,"straightforward attach the cover plate, via the planning app",shorthand,knowledge
+Task_1025,audit the lathe settings straightforward,incomplete,knowledge;tools
+Task_1026,bolt the panel onto the chassis,incomplete,complexity;knowledge;tools
+Task_1027,sort scrap from good parts,incomplete,complexity;knowledge
+Task_1028,Work order: measure the machined parts against limits. Typical task. Follow the drawing. via the planning app,formal,
+Task_1029,Work order: swap the press dies. task. Only the old hands know,formal,complexity
+Task_1030,"straightforward join the frame parts, impact driver needed",shorthand,knowledge
+Task_1031,re-rig the station and verify the jigs,incomplete,complexity;tools
+Task_1032,put together the motor casing intricate with spanners,incomplete,
+Task_1033,"intricate convert the cell to variant B, habit of the team on the tablet terminal",shorthand,
+Task_1034,audit the lathe settings,incomplete,complexity
+Task_1035,"examine the batch for flaws, same as yesterday",shorthand,complexity
+Task_1036,"straightforward audit the lathe settings, checklist on the station",shorthand,tools
+Task_1037,audit the lathe settings,incomplete,complexity;tools
+Task_1038,measure the machined parts against limits regular,incomplete,tools
+Task_1039,"basic examine the batch for flaws, how we always do it",shorthand,
+Task_1040,switch the line to the new product straightforward impact driver needed,incomplete,
+Task_1041,"prepare the machine for the next run, written steps provided",shorthand,complexity
+Task_1042,examine the batch for flaws average,incomplete,tools
+Task_1043,measure the machined parts against limits challenging with spanners,incomplete,
+Task_1044,"demanding swap the press dies, only the old hands know with spanners",shorthand,
+Task_1045,sort scrap from good parts via the planning app,incomplete,complexity
+Task_1046,put together the motor casing light with spanners,incomplete,
+Task_1047,prepare the machine for the next run,incomplete,complexity;knowledge;tools
+Task_1048,verify the surface finish on the tablet terminal,incomplete,complexity
+Task_1049,verify the surface finish intricate,incomplete,knowledge;tools
+Task_1050,"basic attach the cover plate, impact driver needed",shorthand,knowledge

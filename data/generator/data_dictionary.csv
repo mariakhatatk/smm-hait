@@ -1,0 +1,28 @@
+Column,Type,Range/Categories,Measured,Use as predictor of TaskOutcome?,How generated
+Task,ID,Task_1..Task_1050,-,No,Chronological task index across all workers
+HumanID,ID,H001..H020,-,No (use for grouped CV),Persistent worker identifier
+ExperienceLevel,Categorical,Novice/Intermediate/Expert,Worker trait,Yes,Fixed per worker (6/8/6 workers)
+HumanCompletionTime,Integer (min),10-69,During task,No (outcome-side),Base time by complexity x exp(-0.15 z) x lognormal noise
+HumanAccuracy,Integer (%),35-99,Post-task,No (outcome-side),65 + 13 z (z = latent performance score)
+HumanEfficiency,Integer (%),40-99,Post-task,No (outcome-side),From accuracy and time ratio vs standard time + noise
+TaskType,Categorical,Cognitive/Physical/Mixed,Pre-task,Yes,Uniform
+TaskComplexity,Categorical,Easy/Medium/Hard,Pre-task,Yes,Uniform
+TaskStartTime,Timestamp,2023 working days 08:00-15:00,Pre-task,No,Random working day and shift time per worker
+TaskEndTime,Timestamp,Start + CompletionTime,Post-task,No,TaskStartTime + HumanCompletionTime minutes
+TaskOutcome,Categorical,Success/Failure,Post-task,TARGET,Probabilistic quality check on accuracy with overtime penalty
+FocusLevel,Categorical,Low/Medium/High,During task,Yes (with care),From motivation fatigue working conditions + noise; feeds performance
+StressLevel,Integer,1-8,Pre-task,Yes,Worker trait + complexity + conditions + fatigue - experience + noise
+MotivationalLevel,Integer,1-10,Pre-task,Yes,Worker baseline - fatigue effect + noise
+FatigueLevel,Integer,1-10,Pre-task,Yes,Hours into shift + noise
+CommunicationFrequency,Integer,1-10,Pre/during task,Yes,Worker propensity (+ higher for tacit / mixed tasks) + noise
+FeedbackResponseTime,Integer,1-10 (10 = slow),During task,Yes,Faster when communication is higher + noise
+CollaborationScore,Integer,1-10,During task,Yes,Worker propensity + communication + noise
+WorkingConditions,Categorical,Quiet/Noisy/Distracting,Pre-task,Yes,Random per task (36/34/30%)
+ToolsUsed,Categorical,Software/Tools/empty,Pre-task,Yes,Depends on TaskType
+ConfidenceLevel,Categorical,Low/Medium/High,Pre-task,Yes,Experience + recent success history + noise
+EmotionalState,Categorical,Calm/Frustrated/Anxious,Pre-task,Yes,Stress + noise (overlapping not fixed bins)
+SkillLevel,Categorical,Technical/Problem-Solving/empty,Worker trait,Yes,Fixed per worker; matching TaskType gives a small boost
+KnowledgeType,Categorical,Explicit/Implicit/Tacit,Pre-task (task attribute),Yes,Depends on TaskType; moderates teaming effect
+PerformanceTrend,Categorical,Improving/Stable/Declining,Pre-task,Yes,Slope of the worker's last 6 accuracies
+LearningCurve,Integer,1-10,Worker trait (rated),Yes,Worker learning rate rescaled to 1-10 + noise
+SatisfactionLevel,Categorical,Low/Medium/High,Post-task,NO - leakage,Outcome + accuracy + motivation - stress + noise

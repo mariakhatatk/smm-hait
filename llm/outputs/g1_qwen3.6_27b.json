@@ -1,0 +1,16 @@
+{
+  "model": "qwen3.6:27b",
+  "digest": "bcbdbd4bcf86f2c4a56cd1698fb31f9434f7dd99752f71b636c750aaa67a49a5",
+  "kind": "llm",
+  "prompt_version": "g-v1-2026-11-18",
+  "n": 1050,
+  "valid_share": 1.0,
+  "cached_replies": 164,
+  "wall_seconds": 717.4,
+  "accuracy_all_rows": {
+    "TaskType": 1.0,
+    "TaskComplexity": 0.6495238095238095,
+    "KnowledgeType": 0.6466666666666666,
+    "ToolsUsed": 0.6923809523809524
+  }
+}

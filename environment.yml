@@ -1,0 +1,12 @@
+# Reproducible environment for SMM-HAIT.
+# Create with:  conda env create -f environment.yml   (uses conda-forge only)
+# Exact versions of every Python package are pinned in requirements.txt.
+name: smm-hait
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt
